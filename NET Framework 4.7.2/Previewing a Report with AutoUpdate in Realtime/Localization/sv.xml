@@ -144,7 +144,7 @@
     <EditAsData>Redigera som data</EditAsData>
     <EditAsText>Redigera som text</EditAsText>
     <Export>Exportera</Export>
-    <ForceDelete>Tvinga borttagning</ForceDelete>
+    <ForceDelete>Ta bort ändå</ForceDelete>
     <Help>Hjälp</Help>
     <Install>Installera</Install>
     <InvertAll>Invertera alla</InvertAll>
@@ -181,6 +181,7 @@
     <Test>Testa</Test>
     <TryToReconnect>Försök återansluta</TryToReconnect>
     <Up>Upp</Up>
+    <Update>Uppdatera</Update>
     <Upgrade>Uppgradera</Upgrade>
     <UpgradeNow>Uppgradera nu</UpgradeNow>
     <Upload>Ladda upp</Upload>
@@ -215,6 +216,7 @@
     <DataColumns>Datakolumn</DataColumns>
     <Doughnut>Ring</Doughnut>
     <Financial>Finansiell</Financial>
+    <Flow>Flöde</Flow>
     <FullStackedArea>Full-Staplad yta</FullStackedArea>
     <FullStackedBar>Full-Staplad liggande stapel</FullStackedBar>
     <FullStackedColumn>Full-Staplad stapel</FullStackedColumn>
@@ -278,6 +280,7 @@
     <MoveSeriesUp>Flytta serie uppåt</MoveSeriesUp>
     <MoveStripDown>Flytta remsa nedåt</MoveStripDown>
     <MoveStripUp>Flytta remsa uppåt</MoveStripUp>
+    <Network>Nätverk</Network>
     <NoConditions>Inga villkor</NoConditions>
     <NoFilters>Inga filter</NoFilters>
     <Pareto>Pareto</Pareto>
@@ -300,6 +303,7 @@
     <RemoveStrip>Ta bort remsa</RemoveStrip>
     <Ribbon>Menyfliksområde</Ribbon>
     <RunChartWizard>Starta grafguide</RunChartWizard>
+    <Sankey>Sankey</Sankey>
     <Scatter>Spridd</Scatter>
     <ScatterLine>Spridd linje</ScatterLine>
     <ScatterSpline>Spridd spline</ScatterSpline>
@@ -409,6 +413,7 @@
     <Account>Konto</Account>
     <AccountSettings>Kontoinställningar</AccountSettings>
     <AddAPlace>Lägg till en plats</AddAPlace>
+    <AgreeToReceiveNewsletters>Jag godkänner att få marknadsföringsmejl från Stimulsoft, inklusive produktnyheter, versionsmeddelanden och erbjudanden. Jag kan när som helst avsluta prenumerationen.</AgreeToReceiveNewsletters>
     <AreYouSureYouWantDeleteReport>Är du säker på att du vill ta bort rapporten "{0}" från disken?</AreYouSureYouWantDeleteReport>
     <Authorize>Auktorisera</Authorize>
     <AuthorizeWithLicenseKey>Auktorisera med licensnyckel</AuthorizeWithLicenseKey>
@@ -439,6 +444,7 @@
     <CheckForUpdate>Sök efter uppdatering</CheckForUpdate>
     <Cloud>Moln</Cloud>
     <Collection>Samling</Collection>
+    <ConfirmEmailAddress>Bekräfta din e-postadress</ConfirmEmailAddress>
     <Create>Skapa</Create>
     <CreateError>Fel vid skapande av rapport!</CreateError>
     <CreateNewCollection>Skapa ny samling</CreateNewCollection>
@@ -542,6 +548,7 @@
     <SaveFile>Spara fil</SaveFile>
     <SavingToStimulsoftCloudPleaseWait>Sparar rapporten till Stimulsoft Cloud. Vänta!</SavingToStimulsoftCloudPleaseWait>
     <SearchForOnlineTemplates>Sök mallar online</SearchForOnlineTemplates>
+    <SendingEmail>Skickar e-post...</SendingEmail>
     <ShareWindowTitleNew>Dela</ShareWindowTitleNew>
     <ShowAllFiles>Visa alla filer</ShowAllFiles>
     <ShowNotificationMessages>Visa aviseringsmeddelanden</ShowNotificationMessages>
@@ -684,6 +691,7 @@
     <StiIndicator>Indikator</StiIndicator>
     <StiListBox>Listruta</StiListBox>
     <StiMap>Karta</StiMap>
+    <StiMarkdown>Markdown</StiMarkdown>
     <StiMathFormula>Matematisk formel</StiMathFormula>
     <StiMultipleSelection>Flerval</StiMultipleSelection>
     <StiNumberBox>Talruta</StiNumberBox>
@@ -799,6 +807,7 @@
     <NSelected>{0} markerade</NSelected>
     <Nulls>(Null)</Nulls>
     <NumberFilters>Talfilter</NumberFilters>
+    <OpenInDesignerToViewDashboards>Öppna rapporten i designern för att visa dess dashboards.</OpenInDesignerToViewDashboards>
     <ParentElement>Överordnat element</ParentElement>
     <Priority>Prioritet</Priority>
     <RangeMode>Intervalläge</RangeMode>
@@ -808,6 +817,7 @@
     <RemoveField>Ta bort fält</RemoveField>
     <RemoveMobileSurface>Ta bort mobil yta</RemoveMobileSurface>
     <ReplaceValues>Ersätt värden</ReplaceValues>
+    <ReportContainsDashboards>Den här rapporten innehåller dashboards</ReportContainsDashboards>
     <ReportSnapshot>Rapportögonblicksbild</ReportSnapshot>
     <RowsCount>Antal rader</RowsCount>
     <RunFieldsEditor>Kör fältredigerare</RunFieldsEditor>
@@ -828,6 +838,7 @@
     <TransformationHint>Klicka på tabellhuvudet för att tillämpa sortering eller filtrering, eller för att ändra data. Den här transformationen tillämpas endast på det här objektets data.</TransformationHint>
     <Trend>Trend</Trend>
     <ViewEditCompilationNotice>Du kan inte redigera en rapport vars egenskap 'Report.CalculationMode' är inställd på 'Compilation'. Ställ in den egenskapen på 'Interpretation'.</ViewEditCompilationNotice>
+    <ViewEditCompilationTitle>Redigering är inte tillgänglig</ViewEditCompilationTitle>
     <ViewModeDesktop>Skrivbord</ViewModeDesktop>
     <ViewModeMobile>Mobil</ViewModeMobile>
   </Dashboard>
@@ -974,7 +985,9 @@
     <AllowSQLFormatting>Tillåt SQL-formatering</AllowSQLFormatting>
     <AutomaticallyGeneratedExpression>Det här är ett automatiskt genererat uttryck.</AutomaticallyGeneratedExpression>
     <BetweenMetrics>Mellan 1 och 10 mätvärden kan väljas.</BetweenMetrics>
+    <Blockquote>Citat</Blockquote>
     <CantFind>Kan inte hitta de data du söker.</CantFind>
+    <CodeBlock>Kodblock</CodeBlock>
     <CollapseToDefinitions>&amp;Kollapsa till definitioner</CollapseToDefinitions>
     <Column>Kolumn: {0}</Column>
     <EntireScope>&amp;Hela området</EntireScope>
@@ -994,7 +1007,9 @@
     <MatchWholeWord>Matcha &amp;hela ord</MatchWholeWord>
     <MaximumDimensions>Högst 7 dimensioner kan väljas.</MaximumDimensions>
     <NotFound>Hittades inte</NotFound>
+    <OrderedList>Numrerad lista</OrderedList>
     <Outlining>&amp;förhandsgranska</Outlining>
+    <Paragraph>Stycke</Paragraph>
     <PromptOnReplace>Fråga vid ersätt</PromptOnReplace>
     <Replace>&amp;Ersätt</Replace>
     <ReplaceAll>Ersätt &amp;alla</ReplaceAll>
@@ -1006,7 +1021,9 @@
     <SelectionOnly>Markerat &amp;endast</SelectionOnly>
     <ShowAutoGeneratedCode>Visa automatgenererad kod</ShowAutoGeneratedCode>
     <ShowLineNumbers>Visa radnummer</ShowLineNumbers>
+    <Split>Delad</Split>
     <StopOutlining>Sluta&amp; förhandsgranska</StopOutlining>
+    <TaskList>Uppgiftslista</TaskList>
     <titleFind>Sök</titleFind>
     <titleGotoLine>Gå till rad</titleGotoLine>
     <titleReplace>Ersätt</titleReplace>
@@ -1038,7 +1055,10 @@
   </Errors>
   <ExceptionProvider>
     <Assemblies>Assemblies</Assemblies>
+    <BackupsKeptFor30Days>Säkerhetskopior som du inte återställer nu sparas i 30 dagar.</BackupsKeptFor30Days>
     <ClickIgnore>Klicka på Ignorera för att ta bort alla autosparade filer.</ClickIgnore>
+    <DeleteAllBackups>Radera alla säkerhetskopior...</DeleteAllBackups>
+    <DesignerClosedUnexpectedly>Designern avslutades oväntat förra gången</DesignerClosedUnexpectedly>
     <Exception>Undantag</Exception>
     <ExceptionReport>Undantagsrapport</ExceptionReport>
     <Framework>Ramverk</Framework>
@@ -1049,6 +1069,7 @@
     <SaveToFile>Spara till fil</SaveToFile>
     <SendErrorFailed>Det gick inte att leverera felmeddelandet.</SendErrorFailed>
     <SendErrorSuccess>Felmeddelandet levererades korrekt.</SendErrorSuccess>
+    <Sending>Skickar...</Sending>
     <Source>Källa</Source>
     <StackTrace>Stackspårning</StackTrace>
     <YouCanRestore>Du kan återställa osparade ändringar från en säkerhetskopieringsfil.</YouCanRestore>
@@ -1057,17 +1078,20 @@
   <Export>
     <AddPageBreaks>Lägg till sidbrytning</AddPageBreaks>
     <AllBands>Alla band</AllBands>
-    <AllowAddOrModifyTextAnnotations>Tillåt att lägga till eller modifiera textbeskrivningar</AllowAddOrModifyTextAnnotations>
-    <AllowCopyTextAndGraphics>Tillåt kopiering av text och grafik</AllowCopyTextAndGraphics>
+    <AllowAddOrModifyTextAnnotations>Kommentering</AllowAddOrModifyTextAnnotations>
+    <AllowCopyTextAndGraphics>Kopiering av innehåll</AllowCopyTextAndGraphics>
     <AllowEditable>Tillåt redigering:</AllowEditable>
-    <AllowModifyContents>Tillåt redigering av innehåll</AllowModifyContents>
-    <AllowPrintDocument>Tillåt att skriva ut dokument</AllowPrintDocument>
+    <AllowModifyContents>Ändring av dokumentet</AllowModifyContents>
+    <AllowPrintDocument>Utskrift</AllowPrintDocument>
     <Auto>Auto</Auto>
     <BandsFilter>Bandfilter:</BandsFilter>
     <CancelExport>Avbryt export</CancelExport>
     <Color>Färg</Color>
+    <ColorMode>Färgläge</ColorMode>
     <Compressed>Komprimering</Compressed>
+    <Compression>Komprimering</Compression>
     <CompressToArchive>Komprimera till arkiv</CompressToArchive>
+    <Content>Innehåll</Content>
     <ContinuousPages>Löpande sidor</ContinuousPages>
     <DataAndHeaders>Data och rubriker</DataAndHeaders>
     <DataAndHeadersFooters>Data och Sidhuvud/Fot</DataAndHeadersFooters>
@@ -1076,13 +1100,16 @@
     <DigitalSignature>Digital signatur</DigitalSignature>
     <DigitalSignatureCertificateNotSelected>Certifikat är inte valt</DigitalSignatureCertificateNotSelected>
     <DigitalSignatureError>Digitalt signaturfel i steg</DigitalSignatureError>
+    <Document>Dokument</Document>
     <DocumentSecurity>Dokumentsäkerhet</DocumentSecurity>
     <DotMatrixMode>Dot-Matrix läge</DotMatrixMode>
     <EmbeddedFonts>Inbyggda fonter</EmbeddedFonts>
     <EmbeddedImageData>Inbakat bilddata</EmbeddedImageData>
     <EnableAnimation>Aktivera animering</EnableAnimation>
     <Encoding>Encoding:</Encoding>
+    <Encryption>Kryptering</Encryption>
     <EncryptionError>Encryption fel i stege</EncryptionError>
+    <EncryptionMethod>Krypteringsmetod</EncryptionMethod>
     <EscapeCodes>Escapekoder</EscapeCodes>
     <Exactly>Exakt</Exactly>
     <ExceptEditableFields>Undanta redigerbara fält</ExceptEditableFields>
@@ -1099,6 +1126,7 @@
     <ExportObjectFormatting>Exportera objektformattering</ExportObjectFormatting>
     <ExportPageBreaks>Exportera sidbrytningar</ExportPageBreaks>
     <ExportRtfTextAsImage>Exportera formatterad text som bilder</ExportRtfTextAsImage>
+    <ExportTo>Exportera till {0}</ExportTo>
     <ExportTypeBmpFile>BMP-bild...</ExportTypeBmpFile>
     <ExportTypeCalcFile>Öppna dokument Calc-fil...</ExportTypeCalcFile>
     <ExportTypeCsvFile>CSV-fil...</ExportTypeCsvFile>
@@ -1114,6 +1142,7 @@
     <ExportTypeImageFile>Bildfil...</ExportTypeImageFile>
     <ExportTypeJpegFile>JPEG-bild...</ExportTypeJpegFile>
     <ExportTypeJsonFile>JSON-fil...</ExportTypeJsonFile>
+    <ExportTypeMarkdownFile>Markdown-fil...</ExportTypeMarkdownFile>
     <ExportTypeMetafile>Windows metafil...</ExportTypeMetafile>
     <ExportTypeMhtFile>MHT Web arkiv...</ExportTypeMhtFile>
     <ExportTypePcxFile>PCX bild...</ExportTypePcxFile>
@@ -1130,9 +1159,12 @@
     <ExportTypeWriterFile>Öppna dokument Skrivar-fil...</ExportTypeWriterFile>
     <ExportTypeXmlFile>XML-fil...</ExportTypeXmlFile>
     <ExportTypeXpsFile>Microsoft XPS-fil...</ExportTypeXpsFile>
+    <FloydSteinbergMonochrome>Monokrom (Floyd-Steinberg)</FloydSteinbergMonochrome>
+    <FontsAndImages>Teckensnitt och bilder</FontsAndImages>
+    <Format>Format</Format>
     <GetCertificateFromCryptoUI>Hämta certifikat från krypto-gränssnitt</GetCertificateFromCryptoUI>
     <ImageCompressionMethod>Bildkompressionsmetod:</ImageCompressionMethod>
-    <ImageCutEdges>Beskär kanter</ImageCutEdges>
+    <ImageCutEdges>Beskär marginaler</ImageCutEdges>
     <ImageFormat>Bildformat:</ImageFormat>
     <ImageGrayscale>Gråskala</ImageGrayscale>
     <ImageMonochrome>Monokrom</ImageMonochrome>
@@ -1140,26 +1172,41 @@
     <ImageResolution>Bildupplösning:</ImageResolution>
     <ImageResolutionMode>Bildupplösningsläge:</ImageResolutionMode>
     <ImageType>Bildtyp</ImageType>
+    <Images>Bilder</Images>
     <labelEncryptionKeyLength>Kryptering nyckellängd:</labelEncryptionKeyLength>
     <labelOwnerPassword>Ägarens lösenord:</labelOwnerPassword>
     <labelSubjectNameString>Ämne namnsträng:</labelSubjectNameString>
     <labelUserPassword>Användarens lösenord:</labelUserPassword>
-    <MonochromeDitheringType>Svartvit Ditheringtyp:</MonochromeDitheringType>
+    <MonochromeDitheringType>Ditheringmetod:</MonochromeDitheringType>
     <MoreSettings>Fler inställningar</MoreSettings>
-    <MultipleFiles>Flera filer</MultipleFiles>
+    <MultipleFiles>En fil per sida</MultipleFiles>
     <NoMoreThan>Inte mer än</NoMoreThan>
     <OpenAfterExport>Öppna efter export</OpenAfterExport>
     <Ordered>Ordnad</Ordered>
-    <PdfACompliance>PDF/A efterlevnad</PdfACompliance>
+    <OrderedMonochrome>Monokrom (ordnad)</OrderedMonochrome>
+    <PageBands>Sidhuvuden/sidfötter:</PageBands>
+    <PageBandsAll>Alla</PageBandsAll>
+    <PageBandsFirstAndLast>Första sidhuvud och sista sidfot</PageBandsFirstAndLast>
+    <PageBandsNone>Inga</PageBandsNone>
+    <PdfACompliance>PDF/A (arkivering)</PdfACompliance>
     <PdfUA>PDF/UA (universell tillgänglighet)</PdfUA>
+    <Permissions>Behörigheter</Permissions>
     <PrintingReport>Skriver ut rapport</PrintingReport>
+    <Protection>Skydd</Protection>
+    <Quality>Kvalitet</Quality>
     <RemoveEmptySpaceAtBottom>Ta bort tomt utrymme längst ner på sidan</RemoveEmptySpaceAtBottom>
+    <Resolution>Upplösning</Resolution>
     <RestrictEditing>Begränsa redigering:</RestrictEditing>
     <Scale>Skala:</Scale>
+    <SelectCertificate>Välj ett certifikat</SelectCertificate>
     <Separator>Separation:</Separator>
     <Settings>Inställningar</Settings>
+    <Sheets>Blad</Sheets>
+    <SimpleMonochrome>Monokrom (enkel)</SimpleMonochrome>
     <SkipColumnHeaders>Hoppa över kolumnrubriker</SkipColumnHeaders>
     <StandardPDFFonts>Standard PDF-typsnitt</StandardPDFFonts>
+    <Standards>Standarder</Standards>
+    <SystemDefaultEncoding>Systemstandard</SystemDefaultEncoding>
     <TiffCompressionScheme>TIFF kompressionsformat:</TiffCompressionScheme>
     <title>Exportera inställningar</title>
     <TxtBorderType>Ramtyp</TxtBorderType>
@@ -1168,9 +1215,9 @@
     <TxtBorderTypeSingle>Unicode-enkel</TxtBorderTypeSingle>
     <TxtCutLongLines>Beskär långa rader</TxtCutLongLines>
     <TxtDrawBorder>Rita ram</TxtDrawBorder>
-    <TxtKillSpaceGraphLines>Ta bort radmellanrum i graf</TxtKillSpaceGraphLines>
-    <TxtKillSpaceLines>Ta bort radmellanrum</TxtKillSpaceLines>
-    <TxtPutFeedPageCode>Lägg till sidmatningskod</TxtPutFeedPageCode>
+    <TxtKillSpaceGraphLines>Ta bort rader med bara kantlinjer</TxtKillSpaceGraphLines>
+    <TxtKillSpaceLines>Ta bort tomma rader</TxtKillSpaceLines>
+    <TxtPutFeedPageCode>Sidmatning efter varje sida</TxtPutFeedPageCode>
     <Type>Typ:</Type>
     <UseDefaultSystemEncoding>Använd systemets standardkodning</UseDefaultSystemEncoding>
     <UseDigitalSignature>Använd digital signatur</UseDigitalSignature>
@@ -1215,6 +1262,7 @@
     <JsonReportFiles>JSON Rapport Mallar (*.mrt)|*.mrt</JsonReportFiles>
     <LanguageFiles>{0} filer (*.{1})|*.{2}</LanguageFiles>
     <LanguageForSilverlightFiles>{0} filer för Silverlight rapporter(*.{1})|*.{2}</LanguageForSilverlightFiles>
+    <MarkdownFiles>Markdown-filer (*.md)|*.md</MarkdownFiles>
     <MetaFiles>Metafiler</MetaFiles>
     <MhtFiles>MHT Web Arkivfiler (*.mht)|*.mht</MhtFiles>
     <PackedDocumentFiles>Packade fildokument (*.mdz)|*.mdz</PackedDocumentFiles>
@@ -1224,6 +1272,7 @@
     <PdfFiles>PDF-fil (*.pdf)|*.pdf</PdfFiles>
     <PngFiles>PNG-bild (*.png)|*.png</PngFiles>
     <Ppt2007Files>Microsoft PowerPoint 2007/2013 filer (*.pptx)|*.pptx</Ppt2007Files>
+    <PrnFiles>Skrivarfiler (*.prn)|*.prn</PrnFiles>
     <ReportEmbededDataFiles>Stimulsoft-mallar med inbäddad data (*.mrt)|*.mrt</ReportEmbededDataFiles>
     <ReportFiles>Filrapport (*.mrt)|*.mrt</ReportFiles>
     <RtfFiles>Formatterad text (*.rtf)|*.rtf</RtfFiles>
@@ -1434,6 +1483,7 @@
     <CopyPropertyName>Kopiera egenskapsnamn</CopyPropertyName>
     <DockingPanels>Panelser</DockingPanels>
     <Four>Fyra</Four>
+    <HidePreview>Dölj förhandsgranskningen.</HidePreview>
     <HtmlPreview>HTML förhandsgranskning</HtmlPreview>
     <JsPreview>JS-förhandsgranskning</JsPreview>
     <labelPleaseSelectTypeOfInterface>Vänligen välj typ av interface</labelPleaseSelectTypeOfInterface>
@@ -1450,6 +1500,7 @@
     <RTPreview>WinRT Förhandsgranskning</RTPreview>
     <SetupToolbox>Definiera verktygslåda</SetupToolbox>
     <ShowDescription>Visa beskrivning</ShowDescription>
+    <ShowPreview>Visa förhandsgranskningen.</ShowPreview>
     <SLPreview>Silverlight förhandsgranska</SLPreview>
     <title>Designverktyg</title>
     <WebPreview>Flash förhandsgranska</WebPreview>
@@ -1596,6 +1647,30 @@
     <SetCulture>Spara språkinställningar till rapport</SetCulture>
     <title>Editor för nationella inställningar</title>
   </FormGlobalizationEditor>
+  <FormImageEditor>
+    <DataChooseOtherType>Välj en kolumn av en annan typ.</DataChooseOtherType>
+    <DataNothingToPreview>Inget att förhandsgranska</DataNothingToPreview>
+    <DataNotImage>Radens värde är inte en bild</DataNotImage>
+    <DataTypeNotImage>Kolumner av typen {0} kan inte visas som bilder.</DataTypeNotImage>
+    <ExampleByCondition>Efter villkor</ExampleByCondition>
+    <ExampleFromColumn>Från kolumn</ExampleFromColumn>
+    <ExampleFromFilePath>Från filsökväg</ExampleFromFilePath>
+    <ExampleRecent>Nyligen använd</ExampleRecent>
+    <ExpressionCall>Ange ett uttryck som returnerar en bild</ExpressionCall>
+    <ExpressionRenderHint>Bilden beräknas när rapporten renderas</ExpressionRenderHint>
+    <FileCall>Släpp en bildfil eller klicka för att välja en</FileCall>
+    <FileChoose>Välj en bildfil.</FileChoose>
+    <FileLocalWarning>Den här sökvägen finns bara på den här datorn. På andra datorer hittas inte bilden.</FileLocalWarning>
+    <FileNotImage>Filen är inte en bild</FileNotImage>
+    <LinkCall>Ange eller klistra in en länk till en bild</LinkCall>
+    <LinkNotImage>Länken leder inte till en bild</LinkNotImage>
+    <LinkRenderHint>Bilden läses in via länken när rapporten renderas</LinkRenderHint>
+    <UploadDownscale>Skala ned till {0} px</UploadDownscale>
+    <UploadDownscaleOnSave>Ikonen skalas ned när den sparas.</UploadDownscaleOnSave>
+    <UploadDrop>Släpp en bild, klicka för att välja en fil eller tryck på Ctrl+V</UploadDrop>
+    <UploadSizeWarning>Den här bilden lägger till {0} i rapportfilen. Upplösningen är högre än rapporten behöver, och stora bilder gör rapporten långsammare.</UploadSizeWarning>
+    <UploadStoredHint>Bilden lagras i rapporten</UploadStoredHint>
+  </FormImageEditor>
   <FormInteraction>
     <HyperlinkExternalDocuments>Hyperlänk till Externt Dokument</HyperlinkExternalDocuments>
     <HyperlinkUsingInteractionBookmark>Hyperlänk med bokmärke</HyperlinkUsingInteractionBookmark>
@@ -1609,10 +1684,16 @@
     <BlankReport>Tom rapport</BlankReport>
     <BlankScreen>Tom skärm</BlankScreen>
     <CheckDashboardExpressions>Kontrollera dashboard-uttryck</CheckDashboardExpressions>
+    <ContentWidthMode>Innehållsbredd</ContentWidthMode>
+    <ContentWidthModeClip>Beskär</ContentWidthModeClip>
+    <ContentWidthModeExpandPage>Utöka sidan</ContentWidthModeExpandPage>
+    <ContentWidthModeFitToPage>Anpassa till sidan</ContentWidthModeFitToPage>
+    <ContentWidthModeSplitToPages>Dela upp på sidor</ContentWidthModeSplitToPages>
     <Default>Standard</Default>
     <DefaultSaveFormat>Standardformat för sparande</DefaultSaveFormat>
     <DefaultScriptMode>Standardskriptläge</DefaultScriptMode>
     <DesignSize>Designstorlek</DesignSize>
+    <DisableUIAnimation>Inaktivera animeringar i gränssnittet</DisableUIAnimation>
     <Drawing>Ritning</Drawing>
     <DrawMarkersWhenMoving>Visa markering vid flytt</DrawMarkersWhenMoving>
     <EditAfterInsert>Redigera efter lägg till</EditAfterInsert>
@@ -1671,6 +1752,12 @@
     <ApplyTo>Verkställ för</ApplyTo>
     <Bottom>Nederst:</Bottom>
     <Columns>Kolumn</Columns>
+    <ColumnsCount>{0} kolumner</ColumnsCount>
+    <ColumnsEach>{0} var</ColumnsEach>
+    <ColumnsFullWidth>En kolumn, full bredd</ColumnsFullWidth>
+    <ContentArea>Innehållsområde {0}</ContentArea>
+    <FillAngle>Fyllningsvinkel</FillAngle>
+    <Gap>Mellanrum</Gap>
     <groupColumns>Sidkolumner</groupColumns>
     <groupImage>Vattenstämpelbild</groupImage>
     <groupMargins>Sidmarginaler</groupMargins>
@@ -1679,6 +1766,7 @@
     <groupPaperSource>Paperskälla</groupPaperSource>
     <groupText>Vattenstämpeltext</groupText>
     <Height>Höjd:</Height>
+    <ImageOptions>Bildalternativ</ImageOptions>
     <labelAngle>Vinkel:</labelAngle>
     <labelColumnGaps>Kolumnmellanrum:</labelColumnGaps>
     <labelColumnWidth>Kolumnbredd:</labelColumnWidth>
@@ -1698,17 +1786,22 @@
     <labelText>Text:</labelText>
     <Left>Vänster:</Left>
     <Margins>Marginal</Margins>
+    <Number>Antal</Number>
     <NumberOfColumns>Antal kolumner:</NumberOfColumns>
     <Orientation>Orientering</Orientation>
+    <OriginalSize>Originalstorlek</OriginalSize>
     <PageOrientationLandscape>Liggande</PageOrientationLandscape>
     <PageOrientationPortrait>Stående</PageOrientationPortrait>
     <Paper>Papper:</Paper>
     <RebuildReport>Skapa rapport igen</RebuildReport>
+    <ResourcesAndVariables>Resurser och variabler</ResourcesAndVariables>
     <Right>Höger:</Right>
     <ScaleContent>Skala innehåll</ScaleContent>
     <Size>Storlek:</Size>
+    <Tile>Sida vid sida</Tile>
     <title>Utskriftsformat</title>
     <Top>Överst:</Top>
+    <Transparency>Transparens</Transparency>
     <Width>Bredd:</Width>
   </FormPageSetup>
   <FormReportSetup>
@@ -1716,8 +1809,15 @@
     <groupDescription>Rapportbeskrivning</groupDescription>
     <groupMainParameters>Parametrar som påverkar rapportrendering</groupMainParameters>
     <groupNames>Rapportnamn, alias och författare</groupNames>
+    <groupRendering>Rapportrendering</groupRendering>
     <groupScript>Scriptspråk för din rapport</groupScript>
     <groupUnits>Storlek och koordinater i rapporten använder specificerad enhet</groupUnits>
+    <hintCacheAllData>Behåll alla rapportdata i en enda DataSet</hintCacheAllData>
+    <hintCalculationMode>Hur uttryck utvärderas när rapporten körs.</hintCalculationMode>
+    <hintConvertNulls>Ersätt null med 0, tom text eller false</hintConvertNulls>
+    <hintDescription>Valfritt</hintDescription>
+    <hintNumberOfPass>För värden som blir kända först i slutet.</hintNumberOfPass>
+    <hintReportCacheMode>Lagrar genererade sidor på disk för att spara minne.</hintReportCacheMode>
     <labelInfoDescription>Ange informationen i en rapport</labelInfoDescription>
     <labelInfoMain>Ändra grundläggande rapportparametrar</labelInfoMain>
     <labelNumberOfPass>Antal pass:</labelNumberOfPass>
@@ -1725,12 +1825,27 @@
     <ReportChanged>Rapport ändrad:</ReportChanged>
     <ReportCreated>Rapport skapad:</ReportCreated>
     <title>Rapportinställningar</title>
+    <UseDoublePass>Använd dubbel körning</UseDoublePass>
   </FormReportSetup>
   <FormRichTextEditor>
     <Bullets>Punkter</Bullets>
+    <ExpressionRenderHint>Uttrycket beräknas när rapporten renderas.</ExpressionRenderHint>
+    <FileCall>Släpp en fil med formatterad text eller klicka för att välja en</FileCall>
+    <FileLocalWarning>Den här sökvägen finns bara på den här datorn. På andra datorer hittas inte texten.</FileLocalWarning>
+    <FileWebPage>Filen är en webbsida, inte formatterad text</FileWebPage>
     <FontName>Typsnitt</FontName>
     <FontSize>Storlek</FontSize>
+    <ImportFromFile>Importera från fil</ImportFromFile>
+    <ImportQuestion>Redigeraren innehåller redan text. Ersätta den med texten från ”{0}” eller infoga filen vid markören? Båda kan ångras.</ImportQuestion>
     <Insert>Lägg till uttryck</Insert>
+    <InsertAtCursor>Infoga vid markören</InsertAtCursor>
+    <LinkCall>Ange eller klistra in en länk till en fil med formatterad text</LinkCall>
+    <LinkRenderHint>Texten läses in via länken när rapporten renderas</LinkRenderHint>
+    <LinkWebPage>Länken leder till en webbsida, inte till formatterad text</LinkWebPage>
+    <PreviewHintData>Välj en datakolumn</PreviewHintData>
+    <PreviewHintFile>Välj en fil</PreviewHintFile>
+    <PreviewHintURL>Ange en URL eller ett uttryck</PreviewHintURL>
+    <TabHint>Tryck på Ctrl+Tab för att lämna texten.</TabHint>
     <title>Redigera formatterad text</title>
   </FormRichTextEditor>
   <FormStyleDesigner>
@@ -1852,7 +1967,7 @@
     <ZoomOnePage>En sida</ZoomOnePage>
     <ZoomPageWidth>Sidbredd</ZoomPageWidth>
     <ZoomTwoPages>Två sidor</ZoomTwoPages>
-    <ZoomXXPages>{0} X {1} sidor</ZoomXXPages>
+    <ZoomXXPages>{0} × {1}</ZoomXXPages>
     <ZoomXXPagesCancel>Avbryt</ZoomXXPagesCancel>
   </FormViewer>
   <FormViewerFind>
@@ -1907,6 +2022,7 @@
     <ClickAndDragPickColor>Klicka och dra för att välja en färg</ClickAndDragPickColor>
     <colorpicker_morecolors>&amp;Fler färger...</colorpicker_morecolors>
     <colorpicker_nofill>&amp;Ingen fyllning</colorpicker_nofill>
+    <colorpicker_recentcolorslabel>Senast använda färger</colorpicker_recentcolorslabel>
     <colorpicker_standardcolorslabel>Standardfärger</colorpicker_standardcolorslabel>
     <colorpicker_themecolorslabel>Temafärger</colorpicker_themecolorslabel>
     <colorpickerdialog_alphalabel>&amp;Alfa:</colorpickerdialog_alphalabel>
@@ -1986,386 +2102,426 @@
     <sys_morebuttons>Fler knappar</sys_morebuttons>
   </Gui>
   <HelpComponents>
-    <StiBarCode>Denna komponent gör det möjligt att visa streckkoder i en rapport. Data skickas till ett objekt som en sträng. Strängen kan innehålla vilka symboler som helst, men endast tillåtna symboler för valt diagram kan visas.</StiBarCode>
-    <StiButtonElement>Det här elementet används för att köra ett händelseskript när en användare interagerar med det.</StiButtonElement>
-    <StiButtonUI>En knapp som används för att utlösa en åtgärd eller starta ett kommando.</StiButtonUI>
-    <StiCardsElement>Det här elementet används för att visa grupperade data som kort.</StiCardsElement>
-    <StiChart>Denna komponent gör det möjligt att visa diagram i en rapport. Olika typer av diagram kan visas så som stapel, linje, paj, bubbla, yta, Gantt, punkt m.fl. </StiChart>
-    <StiChartElement>Det här elementet gör det möjligt att visa diagram i en dashboard. Olika typer av diagram är tillgängliga.</StiChartElement>
-    <StiCheckBox>Denna komponent gör det möjligt att visa kryssrutor i en rapport. "Valbar" och "inte valbar" är möjligt.</StiCheckBox>
-    <StiCheckBoxGroupUI>En kryssrutegrupp som används för att välja flera fördefinierade alternativ från en lista.</StiCheckBoxGroupUI>
-    <StiCheckBoxUI>En kryssruta som används för att snabbt slå på eller av ett enskilt alternativ.</StiCheckBoxUI>
-    <StiChildBand>En datarad kan användas för att skapa två serier om barnserien används.</StiChildBand>
-    <StiClone>Denna komponent gör det möjligt att klona delar i en rapport. Kloning kan endast användas för paneler.</StiClone>
-    <StiColumnFooterBand>Denna serie används för att skapa märkning till staplar på dataserien. Stapelmärkningen skrivs ut en gång under varje stapel. Alla komponenter som placeras i denna serie kommer också att skrivas ut under en stapel.</StiColumnFooterBand>
-    <StiColumnHeaderBand>Denna serie används för att skapa rubriken till staplar. Stapelrubriken skrivs ut endast en gång. Alla komponenter som placeras i denna serie kommer också att skrivas ut under en stapel.</StiColumnHeaderBand>
-    <StiComboBoxElement>Representerar ComboBox som används för att antingen skriva ett värde direkt i kontrollen eller välja från listan med befintliga alternativ.</StiComboBoxElement>
-    <StiContainer>Detta är det rektangulära området där andra komponenter, inklusive serier, kan placeras. När kontainrarna flyttas, så flyttas också alla komponenter i den. Kontainern kan placeras både på en serie och på en sida.</StiContainer>
-    <StiCrossDataBand>Denna serie är kopplad till en datakälla. Den skickas ut lika många gånger som det är rader i datakällan. Korsdata skrivs ut från vänster till höger.</StiCrossDataBand>
-    <StiCrossFooterBand>Denna serie används för fotetiketter för korsdataserier. Serien skrivs ut en gång efter alla rader i dataserien. De skrivs ut från vänster till höger.</StiCrossFooterBand>
-    <StiCrossGroupFooterBand>Denna serie används för fotetiketter för en grupp. Den placeras under korsdataserien. Varje etikett tillhör den specificerade rubriken. De skrivs ut från vänster till höger.</StiCrossGroupFooterBand>
-    <StiCrossGroupHeaderBand>Denna serie är basserien för rapportrenderingen med grupperingar, när korsdata används. Det är inte möjligt att skapa grupper utan denna serie. Komponenterna för att visa information grupperat placeras under grupprubriken. Informationen kan grupperas utifrån gruppnamn, datum, villkor för gruppen mm. Serien skrivs ut i början av varje grupp. De skrivs ut från vänster till höger.</StiCrossGroupHeaderBand>
-    <StiCrossHeaderBand>Denna serie används för rubriker. Den används tillsammans med korsserier. De skrivs ut från vänster till höger.</StiCrossHeaderBand>
-    <StiCrossTab>Cross-tab-komponenten används för strukturerad data som visas som en tabell.</StiCrossTab>
-    <StiDataBand>Serien kopplas till en datakälla och skrivs ut lika många gånger som det finns rader i datakällan.</StiDataBand>
-    <StiDatePickerElement>Elementet används för att välja datum och tid.</StiDatePickerElement>
-    <StiDatePickerUI>En datumväljare som används för att välja ett datum från en kalender.</StiDatePickerUI>
-    <StiElectronicSignature>Den här komponenten används för att lägga till en grafisk signatur, bild, initialer och text.</StiElectronicSignature>
-    <StiEmptyBand>Serien används för att fylla ut tomt utrymme på botten av sidan. Denna serie fuller ut ledigt utrymme på varje sida i rapporten.</StiEmptyBand>
-    <StiFilterCategory>En grupp element som används för att välja och filtrera värden.</StiFilterCategory>
-    <StiFooterBand>Serien används för att skriva ut en sammanfattning av dataserien. Den placeras under dataserien och skrivs ut en gång efter alla rader i vilket dataserien skrivs ut.</StiFooterBand>
-    <StiGauge>Komponenten låter dig visa ett värde inom en nivå. Det kan ha olika grafisk representation.</StiGauge>
-    <StiGaugeElement>Elementet gör det möjligt att visa ett värde inom ett fördefinierat intervall. Det kan ha olika grafiska representationer.</StiGaugeElement>
-    <StiGroupFooterBand>Gruppfotsserien används för att skriva ut gruppfoten. Denna serie placeras efter dataserien. Detta är dataserien som kopplas till grupprubrikserien. Varje gruppfotserie hör till den specificerade grupprubrikserien. Gruppfotserien skrivs inte ut utan grupprubrikserien.</StiGroupFooterBand>
-    <StiGroupHeaderBand>Denna serie är basserien för rapportrenderingen med grupperingar. Komponenten för att visa information grupperat placeras under grupprubriken. Informationen kan grupperas utifrån gruppnamn, datum, villkor för gruppen mm. Denna serie skrivs ut en gång i början av varje grupp.</StiGroupHeaderBand>
-    <StiHeaderBand>Denna serie används för rubriker. Den används tillsammans med dataserier.</StiHeaderBand>
-    <StiHierarchicalBand>Denna serie kopplas till datakällan och skrivs ut lika många gånger som det finns rader i datakällan. Data skrivs ut som ett träd.</StiHierarchicalBand>
-    <StiHorizontalLinePrimitive>Denna komponent används för att skriva ut en linje.</StiHorizontalLinePrimitive>
-    <StiIconUI>En ikon som används för att visa en symbolisk grafik eller visuell markör.</StiIconUI>
-    <StiImage>Denna komponent används för att skriva ut bilder. Den stödjer format så som BMP, JPG, JPEG, GIF, TIFF, PNG, ICO, WMF, EMF.</StiImage>
-    <StiImageElement>Det här elementet används för att mata ut bilder. Det stöder följande grafikformat: BMP, JPG, JPEG, GIF, TIFF, PNG, ICO, WMF, EMF, SVG.</StiImageElement>
-    <StiImageUI>En bild som används för att visa grafiskt innehåll i gränssnittet.</StiImageUI>
-    <StiIndicatorElement>Elementet visar skillnaden i värden mellan indata.</StiIndicatorElement>
-    <StiLabelUI>En etikett som används för att visa text eller korta rubriker.</StiLabelUI>
-    <StiListBoxElement>Elementet gör det möjligt att välja objekt i en lista.</StiListBoxElement>
-    <StiListUI>En lista som används för att visa valbara objekt i en vertikal samling.</StiListUI>
-    <StiMap>Den här komponenten används för att visa data som är geografiskt inriktade.</StiMap>
-    <StiMapCategory>Grupp av element för arbete med kartor och data.</StiMapCategory>
-    <StiMapElement>Det här elementet används för att visa data som är geografiskt inriktade.</StiMapElement>
-    <StiMathFormula>Den här komponenten används för att visa matematiska formler i en rapport.</StiMathFormula>
-    <StiMultiListUI>En lista som används för att välja flera objekt från samma samling.</StiMultiListUI>
-    <StiMultiSelectUI>En väljare som används för att välja flera värden från en förberedd lista.</StiMultiSelectUI>
-    <StiNumberBoxElement>Det här elementet används för att välja ett numeriskt värde eller ange ett intervall av numeriska värden.</StiNumberBoxElement>
-    <StiNumberInputUI>Ett numeriskt inmatningsfält som används för att ange numeriska värden med kontrollerad inmatning.</StiNumberInputUI>
-    <StiOnlineMapElement>Det här elementet används för att visa geografiska markörer på onlinekartan.</StiOnlineMapElement>
-    <StiOverlayBand>Denna serie används för att skriva ut vattenstämpel på en sida.</StiOverlayBand>
-    <StiPageFooterBand>Denna serie används för att skriva ut information längst ner på varje sida. Den används för att skriva ut sidnummer, datum och annan information.</StiPageFooterBand>
-    <StiPageHeaderBand>Denna serie används för att skriva ut sidhuvud. Den skrivs ut längst upp på varje sida och används för att skriva ut sidnummer, datum och annan information.</StiPageHeaderBand>
-    <StiPanel>Detta är den rektangulära region i vilket andra komponenter, inklusive serier, kan placeras. När en panel flyttas, så flyttas komponenterna i den också. Panelen kan placeras på en serie eller en sida.</StiPanel>
-    <StiPanelElement>Ett rektangulärt område som kan innehålla andra element. När panelen flyttas flyttas även elementen i den.</StiPanelElement>
-    <StiPanelUI>En panel som används för att gruppera och ordna andra kontroller inom ett område.</StiPanelUI>
-    <StiPdfDigitalSignature>Den här interaktiva komponenten används för att ange en plats för den digitala signaturen efter att rapporten har exporterats till Adobe PDF.</StiPdfDigitalSignature>
-    <StiPdfDigitalSignatureElement>Den här komponenten används för att ange en plats för den digitala signaturen och fält från certifikatet vid export till PDF.</StiPdfDigitalSignatureElement>
-    <StiPivotTableElement>Pivottabellelementet används för att representera strukturerad data som en tabell.</StiPivotTableElement>
-    <StiProgressElement>Elementet visar förhållandet mellan indata. Det kan presenteras i olika lägen – cirkel, munk, staplar.</StiProgressElement>
-    <StiRadioGroupUI>En alternativknappsgrupp som används för att välja ett alternativ från en fördefinierad uppsättning värden.</StiRadioGroupUI>
-    <StiRangeSelectorElement>Den här komponenten används för att välja ett intervall av värden på en skala eller tidslinje. Den låter användare visuellt definiera intervallets minimi- och maximigränser.</StiRangeSelectorElement>
-    <StiRangeSliderUI>Ett intervallreglage som används för att definiera minimi- och maximivärden på en skala.</StiRangeSliderUI>
-    <StiRectanglePrimitive>Denna komponent används för att skriva ut rektanglar.</StiRectanglePrimitive>
-    <StiRegionMapElement>Det här elementet används för att visa data som är geografiskt inriktade.</StiRegionMapElement>
-    <StiReportSummaryBand>Denna serie används för att skriva ut summeringar genom en hel rapport. Den skrivs ut en gång i slutet på rapporten.</StiReportSummaryBand>
-    <StiReportTitleBand>Denna serie används för att skriva ut rapportens titel. Den skrivs ut i början av rapporten.</StiReportTitleBand>
-    <StiRichText>Denna komponent används för att skriva ut och redigera RTF-text. Den stödjer också att öppna och spara filer i RTF-format.</StiRichText>
-    <StiRoundedRectanglePrimitive>Denna komponent används för att skriva ut rektanglar med rundade hörn.</StiRoundedRectanglePrimitive>
-    <StiScreen>En skärm som innehåller kontroller, layout och användarinteraktioner för en appsida.</StiScreen>
-    <StiSelectUI>En väljruta som används för att välja ett värde från en rullgardinslista.</StiSelectUI>
-    <StiShape>Denna komponent används för att infoga figurer så som pilar, diagonala linjer, horisontella linjer, ovaler, rektanglar, rundade rektanglar, trianglar mm.</StiShape>
-    <StiShapeElement>Det här elementet används för att infoga färdiga former, till exempel pilar, diagonal linje nedåt, diagonal linje uppåt, horisontell linje, vänster- och högerlinjer, oval, rektangel, rundad rektangel, över- och underkantslinjer, triangel, vertikal linje.</StiShapeElement>
-    <StiSignature>Den här komponenten används för att lägga till en elektronisk eller digital signatur i en rapport.</StiSignature>
-    <StiSliderUI>Ett reglage som används för att välja ett värde på en kontinuerlig numerisk skala.</StiSliderUI>
-    <StiSparkline>Den här komponenten används för att skapa mikrografik i en rapport. Den gör det möjligt att följa dynamiskt föränderlig data som staplar, linjer och ytor.</StiSparkline>
-    <StiSubReport>Denna komponent används för att skriva ut annan information på valfria placeringar i rapporten.</StiSubReport>
-    <StiSwitchUI>En brytare som används för att slå på eller av en inställning med ett klick.</StiSwitchUI>
-    <StiTable>Denna komponent är en uppsättning dataelement som organiseras utifrån en modell med vertikala kolumner och horisontella rader.</StiTable>
-    <StiTableElement>Det här elementet är en uppsättning dataelement som organiseras med hjälp av en modell av vertikala kolumner och horisontella rader.</StiTableElement>
-    <StiTableOfContents>Den här komponenten används för att skapa en innehållsförteckning i en rapport.</StiTableOfContents>
-    <StiTableUI>En tabell som används för att visa data tydligt i rader och kolumner.</StiTableUI>
-    <StiText>Denna komponent är baskomponenten för att skriva ut data som text.</StiText>
-    <StiTextElement>Det här elementet är ett grundläggande objekt för att mata ut data som text.</StiTextElement>
-    <StiTextInCells>Denna komponent används för att skriva ut text i celler. Den används ofta för att skapa formulär.</StiTextInCells>
-    <StiTextInputUI>Ett textinmatningsfält som används för att ange och redigera textvärden.</StiTextInputUI>
-    <StiTreeViewBoxElement>Elementet används för att välja värden med en listruta i form av ett träd.</StiTreeViewBoxElement>
-    <StiTreeViewElement>Representerar elementet som används för att visa hierarkiska data som ett träd.</StiTreeViewElement>
-    <StiVerticalLinePrimitive>Denna komponent används för att skriva ut vertikala linjer.</StiVerticalLinePrimitive>
-    <StiWebContentElement>Komponenten gör det möjligt att lägga till webbinnehåll i dashboards.</StiWebContentElement>
-    <StiWinControl>Denna komponent gör det möjligt att visa visuella kontroller från .NET.</StiWinControl>
-    <StiZipCode>Denna komponent används för att skriva ut postnummer.</StiZipCode>
+    <CategoryBands>Band som skriver ut rubriker, data och sidfötter.</CategoryBands>
+    <CategoryComponents>Komponenter som visar text, bilder och andra data.</CategoryComponents>
+    <CategoryCrossBands>Band som skrivs ut från vänster till höger.</CategoryCrossBands>
+    <StiBarCode>Visar en streckkod.</StiBarCode>
+    <StiButtonElement>Kör ett skript vid klick.</StiButtonElement>
+    <StiButtonUI>Startar en åtgärd eller ett kommando.</StiButtonUI>
+    <StiCardsElement>Visar grupperade data som kort.</StiCardsElement>
+    <StiChart>Visar data som ett diagram.</StiChart>
+    <StiChartElement>Visar data som ett diagram.</StiChartElement>
+    <StiCheckBox>Visar ett sant eller falskt värde som en bock.</StiCheckBox>
+    <StiCheckBoxGroupUI>Erbjuder alternativ där flera kan kryssas i.</StiCheckBoxGroupUI>
+    <StiCheckBoxUI>Slår på eller av ett alternativ.</StiCheckBoxUI>
+    <StiChildBand>Skriver ut ett band till för samma datarad.</StiChildBand>
+    <StiClone>Upprepar innehållet i en panel.</StiClone>
+    <StiColumnFooterBand>Skrivs ut under varje kolumn i bandet Data.</StiColumnFooterBand>
+    <StiColumnHeaderBand>Skrivs ut ovanför varje kolumn i bandet Data.</StiColumnHeaderBand>
+    <StiComboBoxElement>Väljer ett värde från en rullgardinslista.</StiComboBoxElement>
+    <StiContainer>Grupperar andra komponenter i ett område.</StiContainer>
+    <StiCrossDataBand>Skrivs ut en gång per rad, från vänster till höger.</StiCrossDataBand>
+    <StiCrossFooterBand>Skrivs ut efter bandet Korsad data.</StiCrossFooterBand>
+    <StiCrossGroupFooterBand>Skrivs ut i slutet av varje korsgrupp.</StiCrossGroupFooterBand>
+    <StiCrossGroupHeaderBand>Skrivs ut i början av varje korsgrupp.</StiCrossGroupHeaderBand>
+    <StiCrossHeaderBand>Skrivs ut före bandet Korsad data.</StiCrossHeaderBand>
+    <StiCrossTab>Visar strukturerade data som en korstabell.</StiCrossTab>
+    <StiDataBand>Skrivs ut en gång per rad i en datakälla.</StiDataBand>
+    <StiDatePickerElement>Väljer datum och tid.</StiDatePickerElement>
+    <StiDatePickerUI>Visar en kalender för att välja datum.</StiDatePickerUI>
+    <StiElectronicSignature>Lägger till en signatur som ritning, text eller bild.</StiElectronicSignature>
+    <StiEmptyBand>Fyller det lediga utrymmet längst ner på en sida.</StiEmptyBand>
+    <StiFilterCategory>Element som väljer och filtrerar värden.</StiFilterCategory>
+    <StiFooterBand>Skrivs ut efter raderna i bandet Data.</StiFooterBand>
+    <StiGauge>Visar ett värde inom ett intervall.</StiGauge>
+    <StiGaugeElement>Visar ett värde inom ett intervall.</StiGaugeElement>
+    <StiGroupFooterBand>Skrivs ut i slutet av varje grupp.</StiGroupFooterBand>
+    <StiGroupHeaderBand>Skrivs ut i början av varje grupp.</StiGroupHeaderBand>
+    <StiHeaderBand>Skrivs ut före raderna i bandet Data.</StiHeaderBand>
+    <StiHierarchicalBand>Skriver ut raderna i en datakälla som ett träd.</StiHierarchicalBand>
+    <StiHorizontalLinePrimitive>Ritar en horisontell linje.</StiHorizontalLinePrimitive>
+    <StiIconUI>Visar en ikon.</StiIconUI>
+    <StiImage>Visar en bild.</StiImage>
+    <StiImageElement>Visar en bild.</StiImageElement>
+    <StiImageUI>Visar en bild.</StiImageUI>
+    <StiIndicatorElement>Visar skillnaden mellan värden.</StiIndicatorElement>
+    <StiLabelUI>Visar en kort text.</StiLabelUI>
+    <StiListBoxElement>Väljer objekt i en lista.</StiListBoxElement>
+    <StiListUI>Visar en lista för att välja ett objekt.</StiListUI>
+    <StiMap>Visar data på en karta.</StiMap>
+    <StiMapCategory>Element som visar data på en karta.</StiMapCategory>
+    <StiMapElement>Visar data på en karta.</StiMapElement>
+    <StiMarkdown>Visar Markdown-text.</StiMarkdown>
+    <StiMathFormula>Visar en matematisk formel.</StiMathFormula>
+    <StiMultiListUI>Visar en lista för att välja flera objekt.</StiMultiListUI>
+    <StiMultiSelectUI>Visar en rullgardinslista för att välja flera värden.</StiMultiSelectUI>
+    <StiNumberBoxElement>Väljer ett tal eller ett talintervall.</StiNumberBoxElement>
+    <StiNumberInputUI>Tar emot ett tal från användaren.</StiNumberInputUI>
+    <StiOnlineMapElement>Visar markörer på en onlinekarta.</StiOnlineMapElement>
+    <StiOverlayBand>Skriver ut ett vattenmärke på varje sida.</StiOverlayBand>
+    <StiPageFooterBand>Skrivs ut längst ner på varje sida.</StiPageFooterBand>
+    <StiPageHeaderBand>Skrivs ut längst upp på varje sida.</StiPageHeaderBand>
+    <StiPanel>Grupperar andra komponenter i ett område.</StiPanel>
+    <StiPanelElement>Grupperar andra element i ett område.</StiPanelElement>
+    <StiPanelUI>Grupperar andra kontroller i ett område.</StiPanelUI>
+    <StiPdfDigitalSignature>Markerar platsen för en digital signatur i PDF.</StiPdfDigitalSignature>
+    <StiPdfDigitalSignatureElement>Markerar platsen för en digital signatur i PDF.</StiPdfDigitalSignatureElement>
+    <StiPivotTableElement>Visar strukturerade data som en pivottabell.</StiPivotTableElement>
+    <StiProgressElement>Visar ett värde som en del av helheten.</StiProgressElement>
+    <StiRadioGroupUI>Erbjuder alternativ där ett kan väljas.</StiRadioGroupUI>
+    <StiRangeSelectorElement>Väljer ett intervall på en skala eller tidslinje.</StiRangeSelectorElement>
+    <StiRangeSliderUI>Ställer in ett intervall på en skala.</StiRangeSliderUI>
+    <StiRectanglePrimitive>Ritar en rektangel.</StiRectanglePrimitive>
+    <StiRegionMapElement>Visar data på en karta över regioner.</StiRegionMapElement>
+    <StiReportSummaryBand>Skrivs ut en gång i slutet av rapporten.</StiReportSummaryBand>
+    <StiReportTitleBand>Skrivs ut en gång i början av rapporten.</StiReportTitleBand>
+    <StiRichText>Visar formaterad RTF-text.</StiRichText>
+    <StiRoundedRectanglePrimitive>Ritar en rektangel med rundade hörn.</StiRoundedRectanglePrimitive>
+    <StiScreen>Innehåller kontrollerna på en appsida.</StiScreen>
+    <StiSelectUI>Visar en rullgardinslista för att välja ett värde.</StiSelectUI>
+    <StiShape>Visar en färdig form.</StiShape>
+    <StiShapeElement>Visar en färdig form.</StiShapeElement>
+    <StiSignature>Lägger till en elektronisk eller digital signatur.</StiSignature>
+    <StiSliderUI>Ställer in ett värde på en skala.</StiSliderUI>
+    <StiSparkline>Visar ett litet diagram över en dataserie.</StiSparkline>
+    <StiSubReport>Skriver ut en annan rapport eller sida här.</StiSubReport>
+    <StiSwitchUI>Slår på eller av en inställning.</StiSwitchUI>
+    <StiTable>Visar data i rader och kolumner.</StiTable>
+    <StiTableElement>Visar data i rader och kolumner.</StiTableElement>
+    <StiTableOfContents>Skapar innehållsförteckningen.</StiTableOfContents>
+    <StiTableUI>Visar data i rader och kolumner.</StiTableUI>
+    <StiText>Visar data som text.</StiText>
+    <StiTextElement>Visar data som text.</StiTextElement>
+    <StiTextInCells>Visar text med ett tecken per cell.</StiTextInCells>
+    <StiTextInputUI>Tar emot text från användaren.</StiTextInputUI>
+    <StiTreeViewBoxElement>Väljer värden från ett nedfällbart träd.</StiTreeViewBoxElement>
+    <StiTreeViewElement>Visar hierarkiska data som ett träd.</StiTreeViewElement>
+    <StiVerticalLinePrimitive>Ritar en vertikal linje.</StiVerticalLinePrimitive>
+    <StiWebContentElement>Visar webbinnehåll.</StiWebContentElement>
+    <StiWinControl>Visar en visuell .NET-kontroll.</StiWinControl>
+    <StiZipCode>Visar en ZIP-kod.</StiZipCode>
   </HelpComponents>
   <HelpDesigner>
     <ActiveRelation>Anger den prioriterade relationen för att koppla två tabeller. Den används i datatransformation och Dashboards. Endast en relation i varje datakälla kan vara aktiv.</ActiveRelation>
-    <Align>Byt plats för valda komponenter.</Align>
-    <AlignBottom>Justera komponenterna mot nederkant.</AlignBottom>
-    <AlignCenter>Justera komponenterna centrerat.</AlignCenter>
-    <AlignComponentBottom>Tillåter att justera objekt horisontellt mot nederkant för valda komponenter.</AlignComponentBottom>
-    <AlignComponentCenter>Tillåter att justera objekt horisontellt centrerat för valda komponenter.</AlignComponentCenter>
-    <AlignComponentLeft>Tillåter att justera objekt vertikalt mot vänsterkant för valda komponenter.</AlignComponentLeft>
-    <AlignComponentMiddle>Tillåter att justera objekt vertikalt centrerat för valda komponenter.</AlignComponentMiddle>
-    <AlignComponentRight>Tillåter att justera objekt vertikalt mot högerkant för valda komponenter.</AlignComponentRight>
-    <AlignComponentTop>Tillåter att justera objekt horisontellt mot överkant för valda komponenter.</AlignComponentTop>
-    <AlignLeft>Justera innehållet i en komponent vänster.</AlignLeft>
-    <AlignMiddle>Justera innehållet i en komponent mellan övre och nedre kanterna av en komponent.</AlignMiddle>
-    <AlignRight>Justera innehållet i en komponent höger.</AlignRight>
-    <AlignToGrid>Justera mot stödlinjer.</AlignToGrid>
-    <AlignTop>Justera innehållet i en komponent mot överkant.</AlignTop>
-    <AlignWidth>Justera innehållet i en komponent.</AlignWidth>
-    <Angle>Rotera innehållet i en komponent.</Angle>
+    <Align>Justera markerade komponenter.</Align>
+    <AlignBottom>Justera innehållet mot nederkanten.</AlignBottom>
+    <AlignCenter>Centrera innehållet.</AlignCenter>
+    <AlignComponentBottom>Justera komponenterna mot nederkanten.</AlignComponentBottom>
+    <AlignComponentCenter>Centrera komponenterna.</AlignComponentCenter>
+    <AlignComponentLeft>Justera komponenterna mot vänsterkanten.</AlignComponentLeft>
+    <AlignComponentMiddle>Justera komponenterna mot mitten.</AlignComponentMiddle>
+    <AlignComponentRight>Justera komponenterna mot högerkanten.</AlignComponentRight>
+    <AlignComponentTop>Justera komponenterna mot överkanten.</AlignComponentTop>
+    <AlignLeft>Justera innehållet åt vänster.</AlignLeft>
+    <AlignMiddle>Justera innehållet mot mitten.</AlignMiddle>
+    <AlignRight>Justera innehållet åt höger.</AlignRight>
+    <AlignToGrid>Justera markerade komponenter mot stödlinjerna.</AlignToGrid>
+    <AlignTop>Justera innehållet mot överkanten.</AlignTop>
+    <AlignWidth>Marginaljustera innehållet.</AlignWidth>
+    <Angle>Rotera texten.</Angle>
     <AngleWatermark>Rotationsvinkel för vattenstämpel.</AngleWatermark>
-    <Background>Ändra bakgrund för valda komponenter.</Background>
-    <biConditions>Kontrollista för villkor för valda komponenter.</biConditions>
-    <BorderColor>Välj färg på ramen för valda komponenter.</BorderColor>
-    <BorderSidesAll>Byt alla ramsidor för valda komponenter.</BorderSidesAll>
-    <BorderSidesBottom>Byt nedre ramsida för valda komponenter.</BorderSidesBottom>
-    <BorderSidesLeft>Byt vänster ramsida för valda komponenter.</BorderSidesLeft>
-    <BorderSidesNone>Stäng av alla ramsidor för valda komponenter.</BorderSidesNone>
-    <BorderSidesRight>Stäng av höger ramsida för valda komponenter.</BorderSidesRight>
-    <BorderSidesTop>Stäng av övre ramsida för valda komponenter.</BorderSidesTop>
-    <BorderStyle>Välj ramstil för valda komponenter.</BorderStyle>
-    <BringToFront>Lägg valda komponenter överst.</BringToFront>
-    <CenterHorizontally>Tillåter att justera komponenter horisontellt relativt kontainerns kanter.</CenterHorizontally>
-    <CenterVertically>Tillåter att justera komponenter vertikalt relativt kontainerns kanter.</CenterVertically>
+    <Background>Ändra bakgrunden.</Background>
+    <biConditions>Redigera villkoren.</biConditions>
+    <BorderColor>Ändra ramfärgen.</BorderColor>
+    <BorderSidesAll>Visa alla ramsidor.</BorderSidesAll>
+    <BorderSidesBottom>Visa eller dölj nedre ramsidan.</BorderSidesBottom>
+    <BorderSidesLeft>Visa eller dölj vänster ramsida.</BorderSidesLeft>
+    <BorderSidesNone>Dölj alla ramsidor.</BorderSidesNone>
+    <BorderSidesRight>Visa eller dölj höger ramsida.</BorderSidesRight>
+    <BorderSidesTop>Visa eller dölj övre ramsidan.</BorderSidesTop>
+    <BorderStyle>Ändra ramstilen.</BorderStyle>
+    <BringToFront>Placera längst fram.</BringToFront>
+    <CenterHorizontally>Centrera horisontellt i kontainern.</CenterHorizontally>
+    <CenterVertically>Centrera vertikalt i kontainern.</CenterVertically>
     <Close>Stäng Report Designer.</Close>
-    <Columns>Dela sida i kolumner</Columns>
+    <Columns>Dela upp sidan i kolumner.</Columns>
     <CompilationAccess1>Det här dokumentet använder kompileringsprocessen. Om dokumentet kommer från en betrodd källa kan du klicka på knappen "Öppna" för att komma åt det.</CompilationAccess1>
     <CompilationAccess2>Om du är osäker på dokumentets källa men ändå vill visa det kan du klicka på knappen "Öppna i säkert läge". I detta fall används tolkning istället för kompilering, vilket gör att du kan köra dokumentet säkert.</CompilationAccess2>
     <CompilationAccess3>Det här dokumentet använder kompileringsprocessen och det kan vara osäkert. Du kan inte öppna det.</CompilationAccess3>
     <CompilationAccessAllow>Tillåt öppning av dokument med kompilering utan några varningar eller begränsningar.</CompilationAccessAllow>
     <CompilationAccessAsk>Om ett dokument använder kompileringsprocessen visas ett varningsfönster med fördefinierade åtgärder.</CompilationAccessAsk>
+    <CompilationAccessDeniedTitle>Dokumentet kan inte öppnas</CompilationAccessDeniedTitle>
     <CompilationAccessDeny>Neka öppning av dokument som använder kompileringsprocessen. Ett särskilt fönster visas.</CompilationAccessDeny>
     <CompilationAccessForceInterpretation>Dokument med kompilering öppnas utan någon uppmaning men konverteras automatiskt till tolkningsläge, som inte använder kompileringsprocessen.</CompilationAccessForceInterpretation>
+    <CompilationAccessTitle>Dokumentet använder kompilering</CompilationAccessTitle>
     <CompilationModeEnabling>Du växlar till kompileringsläge. Detta läge gör att du kan köra olika kod och ibland kan det vara skadligt. Använd endast detta läge om du förstår alla risker och godkänner dem. Klicka på knappen {0} för att fortsätta.</CompilationModeEnabling>
-    <ComponentSize>Ändra storlek på valda komponenter.</ComponentSize>
-    <ComponentsMenu>Öppnar Komponent-menyn som innehåller oanvända dashboard-element på den mobila ytan.</ComponentsMenu>
-    <CopyStyle>Kopiera stil</CopyStyle>
+    <ComponentSize>Ändra storlek på markerade komponenter.</ComponentSize>
+    <ComponentsMenu>Visa oanvända element.</ComponentsMenu>
+    <CopyStyle>Kopiera stilen till andra komponenter.</CopyStyle>
     <CopyToClipboard>Kopiera till klippbord</CopyToClipboard>
     <CurrencySymbol>Välj valutasymbol.</CurrencySymbol>
     <DashboardNew>Skapa en ny dashboard.</DashboardNew>
-    <DataStore>Visa data registrerad i en rapport.</DataStore>
-    <DateTimeFormat>Välj datum och tidformat för valda komponenter.</DateTimeFormat>
-    <DockingPanels>Panelinställningar.</DockingPanels>
-    <DockStyleBottom>Fäst valda komponenter mot nederkanten.</DockStyleBottom>
-    <DockStyleFill>Fäst valda komponenter mot alla kanter.</DockStyleFill>
-    <DockStyleLeft>Fäst valda komponenter mot vänsterkanten.</DockStyleLeft>
-    <DockStyleNone>Koppla loss valda komponenter.</DockStyleNone>
-    <DockStyleRight>Fäst valda komponenter mot högerkanten.</DockStyleRight>
-    <DockStyleTop>Fäst valda komponenter mot överkanten.</DockStyleTop>
+    <DataStore>Visa data som registrerats i rapporten.</DataStore>
+    <DateTimeFormat>Välj datum- och tidsformat.</DateTimeFormat>
+    <DeleteItem>Radera det markerade objektet.</DeleteItem>
+    <DockingPanels>Visa eller dölj panelerna.</DockingPanels>
+    <DockStyleBottom>Fäst mot nederkanten.</DockStyleBottom>
+    <DockStyleFill>Fäst mot alla kanter.</DockStyleFill>
+    <DockStyleLeft>Fäst mot vänsterkanten.</DockStyleLeft>
+    <DockStyleNone>Koppla loss komponenterna.</DockStyleNone>
+    <DockStyleRight>Fäst mot högerkanten.</DockStyleRight>
+    <DockStyleTop>Fäst mot överkanten.</DockStyleTop>
     <EventsAccess1>Det här dokumentet använder Events. Om dokumentet kommer från en betrodd källa kan du klicka på knappen "Öppna" för att komma åt det.</EventsAccess1>
     <EventsAccess2>Om du är osäker på dokumentets källa men ändå vill visa det kan du klicka på knappen "Öppna i säkert läge". I detta fall ignoreras händelser och körs inte.</EventsAccess2>
-    <FontGrow>Gör teststorleken större.</FontGrow>
-    <FontName>Typsnitt.</FontName>
+    <FontGrow>Gör texten större.</FontGrow>
+    <FontName>Ändra textens typsnitt.</FontName>
     <FontNameWatermark>Typsnitt för vattenstämpel.</FontNameWatermark>
-    <FontShrink>Gör textstorleken mindre.</FontShrink>
-    <FontSize>Textstorlek.</FontSize>
+    <FontShrink>Gör texten mindre.</FontShrink>
+    <FontSize>Ändra textstorleken.</FontSize>
     <FontSizeWatermark>Ändra textstorlek.</FontSizeWatermark>
     <FontStyleBold>Gör texten fet.</FontStyleBold>
     <FontStyleBoldWatermark>Gör vattenstämpelns text fet.</FontStyleBoldWatermark>
     <FontStyleItalic>Gör texten kursiv.</FontStyleItalic>
     <FontStyleItalicWatermark>Gör vattenstämpelns text kursiv.</FontStyleItalicWatermark>
-    <FontStyleStrikeout>Gör texten genomstruken.</FontStyleStrikeout>
-    <FontStyleUnderline>Gör texten understruken.</FontStyleUnderline>
+    <FontStyleStrikeout>Stryk över texten.</FontStyleStrikeout>
+    <FontStyleUnderline>Stryk under texten.</FontStyleUnderline>
     <FontStyleUnderlineWatermark>Gör vattenstämpelns text understruken.</FontStyleUnderlineWatermark>
-    <FormatBoolean>Detta format används för att formatera värdet för boolean-typer.</FormatBoolean>
-    <FormatCurrency>Visa värdet som valuta. Tillåter att visa en siffra med standardvalutan.</FormatCurrency>
-    <FormatCustom>Denna typ används för att visa värden enligt specialdefinition. Denna typ tillåter dataformatering med maskning.</FormatCustom>
-    <FormatDate>Vis värde som datum. Formatet baseras på lokala datuminställningar.</FormatDate>
-    <FormatGeneral>Visa värde utan formatering.</FormatGeneral>
-    <FormatNumber>Det används för generell visning av siffror.</FormatNumber>
-    <FormatPercentage>Visa ett värde som procenttal. Värdet är multiplicerat med 100 för att konvertera till procenttal.</FormatPercentage>
-    <FormatTime>Visa värdet som tid. Tidsformatet baseras på lokala tidsinställningar.</FormatTime>
-    <FormNew>Skapa nytt dialogformulär.</FormNew>
-    <GridMode>Visa stödlinjer som linjer eller punkter.</GridMode>
+    <FormatBoolean>Formatera ett värde av typen Boolean.</FormatBoolean>
+    <FormatCurrency>Visa ett värde som valuta.</FormatCurrency>
+    <FormatCustom>Visa ett värde med valfri formatmask.</FormatCustom>
+    <FormatDate>Visa ett värde som datum.</FormatDate>
+    <FormatGeneral>Visa ett värde utan särskilt format.</FormatGeneral>
+    <FormatNumber>Visa ett värde som tal.</FormatNumber>
+    <FormatPercentage>Visa ett värde som procent.</FormatPercentage>
+    <FormatTime>Visa ett värde som tid.</FormatTime>
+    <FormNew>Skapa ett nytt dialogformulär.</FormNew>
+    <GridMode>Visa stödlinjerna som linjer eller punkter.</GridMode>
     <ImageAlignment>Visa vattenstämpel på sida.</ImageAlignment>
     <ImageTransparency>Ändra vattenstämpelns genomskinlighet.</ImageTransparency>
-    <Interaction>Interaktion</Interaction>
-    <LineSpacing>Välj hur mycket utrymme som visas mellan textrader eller mellan stycken.</LineSpacing>
-    <Link>Koppla komponent till kontainer.</Link>
+    <Interaction>Ställ in interaktionen.</Interaction>
+    <LineSpacing>Ändra radavståndet.</LineSpacing>
+    <Link>Koppla till kontainern.</Link>
     <LoadImage>Läs in fil med vattenstämpel.</LoadImage>
-    <Lock>Lås komponenten. Komponenten kan inte flyttas eller storleksjusteras.</Lock>
-    <MainMenu>Klicka här för att se en lista med möjliga funktioner för en rapport, inklusive öppna, stänga och förhandsgranska.</MainMenu>
-    <MakeHorizontalSpacingEqual>Tillåter horisontell fördelning mellan valda komponenter.</MakeHorizontalSpacingEqual>
-    <MakeVerticalSpacingEqual>Tillåter vertikal fördelning mellan valda komponenter.</MakeVerticalSpacingEqual>
-    <Margins>Välj marginaler för aktuell sida.</Margins>
+    <Lock>Lås position och storlek.</Lock>
+    <MainMenu>Skapa, öppna eller spara en rapport.</MainMenu>
+    <MakeHorizontalSpacingEqual>Gör det horisontella avståndet lika.</MakeHorizontalSpacingEqual>
+    <MakeVerticalSpacingEqual>Gör det vertikala avståndet lika.</MakeVerticalSpacingEqual>
+    <Margins>Välj sidmarginaler.</Margins>
     <menuCheckIssues>Kontrollera rapport för att hitta fel, varningar och rekommendationer.</menuCheckIssues>
     <menuDesignerOptions>Välj inställningar för rapportdesigner.</menuDesignerOptions>
-    <menuEditClearContents>Rensa innehåll.</menuEditClearContents>
-    <menuEditCopy>Kopiera markerade komponenter och lägg dem på klippbordet.</menuEditCopy>
-    <menuEditCut>Klipp ut markerade komponenter och lägg dem på klippbordet.</menuEditCut>
+    <menuEditClearContents>Rensa innehållet.</menuEditClearContents>
+    <menuEditCopy>Kopiera markerade komponenter.</menuEditCopy>
+    <menuEditCut>Klipp ut markerade komponenter.</menuEditCut>
     <menuEditDelete>Radera markerade komponenter.</menuEditDelete>
-    <menuEditPaste>Klistra in innehållet från klippboken till rapporten.</menuEditPaste>
-    <menuExportSettings>Öppnar redigeraren för exportinställningar för aktuell rapport eller dashboard. Inställningarna tillämpas endast vid export av aktuell rapport eller dashboard.</menuExportSettings>
+    <menuEditPaste>Klistra in från Urklipp.</menuEditPaste>
+    <menuExportSettings>Ändra exportinställningarna.</menuExportSettings>
     <menuFAQPage>Gå till webbsida med frågor och svar.</menuFAQPage>
-    <menuGlobalizationStrings>Anropa redigering av språksträngar för nuvarande rapport.</menuGlobalizationStrings>
+    <menuGlobalizationStrings>Redigera globaliseringssträngarna.</menuGlobalizationStrings>
     <menuHelpAboutProgramm>Hämta information om versionen på rapportgeneratorn och versionen på .NET Frameweok.</menuHelpAboutProgramm>
     <menuHomePage>Gå till produktens hemsida.</menuHomePage>
     <menuPageOptions>Välj basparametrar för nuvarande sida. Alla sidinställningar kan ändras via egenskapspanelen.</menuPageOptions>
     <menuPagesManager>Kör siddesignern. Den gör det möjligt att flytta, radera och skapa nya sidor.</menuPagesManager>
-    <menuPreviewSettings>Anropa förhandsgranska inställningsredigering för nuvarande rapport. Inställningar blir giltiga först när nuvarande rapport visas.</menuPreviewSettings>
+    <menuPreviewSettings>Ändra inställningarna för förhandsvisning.</menuPreviewSettings>
     <menuPrint>Välj skrivare, antal kopior och andra skrivarinställningar innan utskrift.</menuPrint>
     <menuPrintPreview>Förhandsgranska rapport innan utskrift.</menuPrintPreview>
     <menuPrintQuick>Skriv ut rapport direkt till standardskrivare. Utskriftsdialogen visas inte.</menuPrintQuick>
-    <menuReportOptions>Välj grundläggande rapportinställningar. Alla inställningar kan ändras i panelen för egenskaper.</menuReportOptions>
+    <menuReportOptions>Ändra rapportalternativen.</menuReportOptions>
     <menuStyleDesigner>Anropa stildesigner för nuvarande rapport.</menuStyleDesigner>
     <menuSupport>Gå till supportsida för att ställa fråga.</menuSupport>
-    <menuViewAlignToGrid>Justera komponenter mot stödlinjer.</menuViewAlignToGrid>
+    <menuViewAlignToGrid>Justera komponenter mot stödlinjerna.</menuViewAlignToGrid>
     <menuViewNormal>Visa sida normalt.</menuViewNormal>
     <menuViewPageBreakPreview>Sättet att visa en sida med ramar till segment.</menuViewPageBreakPreview>
-    <menuViewQuickInfo>Visa förhandsinformation för komponenter; komponentnamn, alias, innehåll, händelser mm.</menuViewQuickInfo>
-    <menuViewShowGrid>Slå på stödlinjer för att kunna justera objekt i en rapport.</menuViewShowGrid>
-    <menuViewShowHeaders>Visa rubrik till serier.</menuViewShowHeaders>
-    <menuViewShowOrder>Visa ordningen på komponenter på en sida.</menuViewShowOrder>
-    <menuViewShowRulers>Visa linjaler, som används för att mäta och rada upp objekt på en sida.</menuViewShowRulers>
-    <menuViewShowSmartGuides>Visa smarta stödlinjer för att placera komponenter i förhållande till varandra.</menuViewShowSmartGuides>
-    <MoveBackward>Flytta en komponent en nivå upp i placeringsordningen av komponenter på sidan.</MoveBackward>
-    <MoveForward>Flytta en komponent en nivå ner i placeringsordningen av komponenter på sidan.</MoveForward>
+    <menuViewQuickInfo>Visa snabbinformation om komponenter.</menuViewQuickInfo>
+    <menuViewShowGrid>Visa stödlinjer.</menuViewShowGrid>
+    <menuViewShowHeaders>Visa bandens rubriker.</menuViewShowHeaders>
+    <menuViewShowOrder>Visa komponenternas ordning.</menuViewShowOrder>
+    <menuViewShowRulers>Visa linjaler.</menuViewShowRulers>
+    <menuViewShowSmartGuides>Visa smarta stödlinjer.</menuViewShowSmartGuides>
+    <MoveBackward>Flytta en nivå bakåt.</MoveBackward>
+    <MoveDown>Flytta det markerade objektet nedåt.</MoveDown>
+    <MoveForward>Flytta en nivå framåt.</MoveForward>
+    <MoveUp>Flytta det markerade objektet uppåt.</MoveUp>
     <NotPossibleEnableCompilationMode>Det går inte att aktivera kompileringsläge för rapporten. Detta är förbjudet av alternativet Compilation Access i designerinställningarna.</NotPossibleEnableCompilationMode>
-    <Orientation>Ändra sidorientering mellan stående och liggande.</Orientation>
-    <PageDelete>Radera sidan från rapporten.</PageDelete>
-    <PageNew>Skapa ny sida.</PageNew>
-    <PageSetup>Visa sidinställningsdialogen.</PageSetup>
-    <PageSize>Välj pappersformat för nuvarande sida i rapporten.</PageSize>
-    <PagesManager>Starta Pages Manager.</PagesManager>
+    <Orientation>Växla mellan stående och liggande.</Orientation>
+    <PageDelete>Radera den aktuella sidan.</PageDelete>
+    <PageNew>Skapa en ny sida.</PageNew>
+    <PageSetup>Ändra sidinställningarna.</PageSetup>
+    <PageSize>Välj pappersformat.</PageSize>
+    <PagesManager>Öppna Redigera sidor.</PagesManager>
     <PressF1>Tryck F1 för detaljer</PressF1>
-    <PropertiesButton>Aktiverar panelen Egenskaper med rapportmallens egenskaper.</PropertiesButton>
-    <Redo>Gör om tidigare ångrad ändring i rapporten.</Redo>
-    <RemoveMobileSurfaceButton>Tar bort den mobila ytan från den aktuella dashboarden.</RemoveMobileSurfaceButton>
-    <ReportNew>Skapa ny rapport.</ReportNew>
-    <ReportOpen>Öppna rapport i Designer.</ReportOpen>
-    <ReportPreview>Förhandsvisa redigerad rapport i Viewer.</ReportPreview>
-    <ReportSave>Spara nuvarande redigerad rapport.</ReportSave>
+    <PropertiesButton>Visa rapportens egenskaper.</PropertiesButton>
+    <Redo>Gör om den ångrade ändringen.</Redo>
+    <RemoveMobileSurfaceButton>Ta bort den mobila ytan.</RemoveMobileSurfaceButton>
+    <ReportNew>Skapa en ny rapport.</ReportNew>
+    <ReportOpen>Öppna en rapport.</ReportOpen>
+    <ReportPreview>Förhandsgranska rapporten.</ReportPreview>
+    <ReportSave>Spara rapporten.</ReportSave>
+    <ScreenNew>Skapa en ny skärm.</ScreenNew>
     <ScriptEvalAccess1>Det här dokumentet använder Script Eval. Om dokumentet kommer från en betrodd källa kan du klicka på knappen "Öppna" för att komma åt det.</ScriptEvalAccess1>
     <ScriptEvalAccess2>Om du är osäker på dokumentets källa men ändå vill visa det kan du klicka på knappen "Öppna i säkert läge". I detta fall ignoreras Script Eval och körs inte.</ScriptEvalAccess2>
     <ScriptSecurityFullAccess>Fullständig skriptåtkomst (inga begränsningar, potentiellt osäkert).</ScriptSecurityFullAccess>
     <ScriptSecuritySafeMode>Säker skriptåtkomst (begränsade funktioner av säkerhetsskäl).</ScriptSecuritySafeMode>
-    <SelectAll>Välj alla komponenter på den aktuella sidan.</SelectAll>
+    <SelectAll>Markera alla komponenter på sidan.</SelectAll>
     <SelectUILanguage>Välj språk i GUI.</SelectUILanguage>
-    <SendToBack>Flytta markerade komponenter bakåt relativt övriga komponenter.</SendToBack>
-    <ServicesConfigurator>Kör Services Configurator.</ServicesConfigurator>
-    <Shadow>Visa komponentens skuggning.</Shadow>
+    <SendToBack>Placera längst bak.</SendToBack>
+    <ServicesConfigurator>Öppna Tjänstekonfiguratorn.</ServicesConfigurator>
+    <Shadow>Visa eller dölj skuggan.</Shadow>
     <ShowBehind>Visa vattenstämpelns text bakom komponenten.</ShowBehind>
     <ShowImageBehind>Lägg vattenstämpelns bild bakom alla komponenter på sidan.</ShowImageBehind>
     <ShowToolbox>Visa verktygslåda.</ShowToolbox>
     <StimulsoftHelp>Hjälp Stimulsoft</StimulsoftHelp>
-    <StyleDesigner>Starta Style Designer.</StyleDesigner>
+    <StyleDesigner>Öppna Stildesign.</StyleDesigner>
     <TellMeMore>Berätta mer</TellMeMore>
     <Text>Vattenstämpeltext.</Text>
     <TextBrush>Ändra textens färg.</TextBrush>
     <TextBrushWatermark>Ändra vattenstämpelns färg.</TextBrushWatermark>
     <TextColor>Ändra textens färg.</TextColor>
-    <TextFormat>Välj formatering för värden.</TextFormat>
-    <ToolbarStyle>Sätt vald stil för alla markerade komponenter.</ToolbarStyle>
-    <Undo>Ångra senaste ändringen i rapporten.</Undo>
-    <ViewModeDesktopButton>Aktivera skrivbordsyta.</ViewModeDesktopButton>
-    <ViewModeMobileButton>Aktivera mobilyta.</ViewModeMobileButton>
-    <WordWrap>Bryt texten i komponenten.</WordWrap>
-    <Zoom>Ange zoomnivå för rapporten.</Zoom>
+    <TextFormat>Välj format för värden.</TextFormat>
+    <ToolbarStyle>Använd en stil på markerade komponenter.</ToolbarStyle>
+    <Undo>Ångra den senaste ändringen.</Undo>
+    <ViewModeDesktopButton>Visa skrivbordsytan.</ViewModeDesktopButton>
+    <ViewModeMobileButton>Visa den mobila ytan.</ViewModeMobileButton>
+    <Watermark>Ändra vattenmärkets inställningar.</Watermark>
+    <WordWrap>Radbryt texten.</WordWrap>
+    <Zoom>Ange zoomnivån.</Zoom>
   </HelpDesigner>
   <HelpDialogs>
-    <StiButtonControl>Representerar knappkontroll.</StiButtonControl>
-    <StiCheckBoxControl>Representerar markeringskontroll.</StiCheckBoxControl>
-    <StiCheckedListBoxControl>Visar listobjekt, i vilket en markering visas till vänster för varje element.</StiCheckedListBoxControl>
-    <StiComboBoxControl>Representerar comboboxen som används för att antingen ange typ för värde direkt i en kontroll eller för att välja från en lista med existerande valmöjligheter.</StiComboBoxControl>
-    <StiDateTimePickerControl>Representerar kontrollen som gör det möjligt att välja datum och tid. Den tillåter också att välja datum- och tidformat.</StiDateTimePickerControl>
-    <StiGridControl>Representerar stödlinjeskontrollen som finns för rader och kolumner.</StiGridControl>
-    <StiGroupBoxControl>Representerar kontrollen som skapar kontainers med ramar och rubriker för GUI-innehåll.</StiGroupBoxControl>
-    <StiLabelControl>En etikett är en gränssnittskontroll som visar text i ett visst format. Det är vanligtvis en statisk kontroll som inte kan ändras av användaren.</StiLabelControl>
-    <StiListBoxControl>Innehåller listan av element som kan väljas.</StiListBoxControl>
-    <StiListViewControl>Representerar ListView-kontrollen som visar listan av alla dataelement.</StiListViewControl>
-    <StiLookUpBoxControl>Innehåller listan med alla element som kan väljas.</StiLookUpBoxControl>
-    <StiNumericUpDownControl>Representerar kontrollen som visar numeriska värden.</StiNumericUpDownControl>
-    <StiPanelControl>Panelelement används för att placera och arrangera objekt.</StiPanelControl>
-    <StiPictureBoxControl>Representerar kontrollen för att visa en bild.</StiPictureBoxControl>
-    <StiRadioButtonControl>Representerar en radioknapp som gör det möjligt för en användare att göra ett val av flera fördefinierade alternativ.</StiRadioButtonControl>
-    <StiRichTextBoxControl>Representerar en kontroll för formaterad text med redigeringsmöjligheter.</StiRichTextBoxControl>
-    <StiTextBoxControl>Representerar en textkontroll för att visa och redigeringsmöjligheter.</StiTextBoxControl>
-    <StiTreeViewControl>Representerar en kontroll för att visa hierarkiska data som ett träd.</StiTreeViewControl>
+    <StiButtonControl>Kör en åtgärd vid klick.</StiButtonControl>
+    <StiCheckBoxControl>Slår på eller av ett alternativ.</StiCheckBoxControl>
+    <StiCheckedListBoxControl>Visar en lista med en kryssruta för varje objekt.</StiCheckedListBoxControl>
+    <StiComboBoxControl>Visar en rullgardinslista för val eller inmatning.</StiComboBoxControl>
+    <StiDateTimePickerControl>Visar en kalender för att välja datum och tid.</StiDateTimePickerControl>
+    <StiGridControl>Visar data i rader och kolumner.</StiGridControl>
+    <StiGroupBoxControl>Grupperar kontroller i en ram med rubrik.</StiGroupBoxControl>
+    <StiLabelControl>Visar en text på formuläret.</StiLabelControl>
+    <StiListBoxControl>Visar en lista för att välja objekt.</StiListBoxControl>
+    <StiListViewControl>Visar en lista med dataobjekt.</StiListViewControl>
+    <StiLookUpBoxControl>Visar en rullgardinslista för att välja ett objekt.</StiLookUpBoxControl>
+    <StiNumericUpDownControl>Tar emot ett tal, med knappar för att ändra det.</StiNumericUpDownControl>
+    <StiPanelControl>Grupperar andra kontroller i ett område.</StiPanelControl>
+    <StiPictureBoxControl>Visar en bild.</StiPictureBoxControl>
+    <StiRadioButtonControl>Väljer ett alternativ i en grupp.</StiRadioButtonControl>
+    <StiRichTextBoxControl>Visar och redigerar formaterad text.</StiRichTextBoxControl>
+    <StiTextBoxControl>Visar och redigerar en text.</StiTextBoxControl>
+    <StiTreeViewControl>Visar hierarkiska data som ett träd.</StiTreeViewControl>
   </HelpDialogs>
   <HelpViewer>
-    <AddPageBreaks>Visuell separator för rapportsidor.</AddPageBreaks>
-    <AllowAddOrModifyTextAnnotations>Begränsad behörighet till att arbeta med noteringar i dokumentet.</AllowAddOrModifyTextAnnotations>
-    <AllowCopyTextAndGraphics>Begränsad behörighet att kopiera information.</AllowCopyTextAndGraphics>
-    <AllowEditable>Tillåter endast komponenter att ändras</AllowEditable>
-    <AllowModifyContents>Begränsad behörighet att redigera text.</AllowModifyContents>
-    <AllowPrintDocument>Begränsad behörighet att skriva ut.</AllowPrintDocument>
-    <Bookmarks>Visa panelen med bokmärken, som kan användas för att navigera direkt till märkta platser.</Bookmarks>
-    <BorderType>Kanttyp på komponenter: enkel - rita kanter på komponenter med +, -, |; Unicode enkel - rita kanter på komponenter med rittecken, Unicode dubbel - rita kanter på komponenter med dubbla rittecken.</BorderType>
-    <Close>Stäng förhandsvisning och återgå till att redigera rapport.</Close>
+    <AddPageBreaks>Visa en avgränsare mellan rapportsidorna.</AddPageBreaks>
+    <AllowAddOrModifyTextAnnotations>Tillåt att anteckningar läggs till och ändras.</AllowAddOrModifyTextAnnotations>
+    <AllowCopyTextAndGraphics>Tillåt kopiering av dokumentets text och grafik.</AllowCopyTextAndGraphics>
+    <AllowEditable>Tillåt ändring av komponenter som har egenskapen Redigerbar påslagen.</AllowEditable>
+    <AllowModifyContents>Tillåt ändring av dokumentets text.</AllowModifyContents>
+    <AllowPrintDocument>Tillåt utskrift av dokumentet.</AllowPrintDocument>
+    <Bookmarks>Visa bokmärken.</Bookmarks>
+    <BorderType>Tecknen för komponenternas kanter: Enkel ritar dem med +, - och |, Unicode-enkel och Unicode-dubbel med enkla eller dubbla ramlinjer. Ingen exporterar texten utan kanter.</BorderType>
+    <Close>Stäng förhandsvisningen.</Close>
     <CloseDotMatrix>Stäng Dot Matrix Viewer och återgå till att redigera rapport.</CloseDotMatrix>
-    <Compressed>Komprimering av det färdiga dokumentet. Det är rekommenderat att alltid använda filkomprimering.</Compressed>
-    <CompressToArchive>Komprimera alla filer och mappar i ziparkivet.</CompressToArchive>
-    <ContinuousPages>Mode för placering av rapportsidor längs vertikalt område.</ContinuousPages>
-    <CurrentPage>Behandlar aktuell sida. Välj detta för att behandla vald rapportsida.</CurrentPage>
-    <CutEdges>Justera ramen på rapportsida.</CutEdges>
-    <CutLongLines>Justera långa linjer (textrader) utiofrån kanterna på komponenterna.</CutLongLines>
+    <Compressed>Komprimera dokumentet. Låt alternativet vara på för en mindre fil.</Compressed>
+    <CompressToArchive>Packa alla filer och mappar i ett zip-arkiv.</CompressToArchive>
+    <ContinuousPages>Placera rapportsidorna under varandra i en enda sammanhängande remsa.</ContinuousPages>
+    <CurrentPage>Endast den aktuella sidan i rapporten.</CurrentPage>
+    <CutEdges>Beskär kanterna på rapportsidorna.</CutEdges>
+    <CutLongLines>Klipp av text som inte får plats i sin komponent i stället för att radbryta den.</CutLongLines>
     <DashboardContains1>Tyvärr, men den här rapporten innehåller en dashboard.</DashboardContains1>
     <DashboardContains2>Du bör öppna denna rapport direkt i designern!</DashboardContains2>
     <DashboardContains3>Du kan inte göra det från rapportvisaren!</DashboardContains3>
-    <DigitalSignature>Digitala signaturen på filen.</DigitalSignature>
-    <DitheringType>Gittertyp: Ingen - inget gitter, Sorterad, FloydSt - med gitter.</DitheringType>
-    <DotMatrixMode>Denna vy visar hur en rapport ser ut om den skrivs ut på en matrisskrivare.</DotMatrixMode>
-    <DrawBorder>Rita kanterna på komponenten med grafiska tecken.</DrawBorder>
+    <DigitalSignature>Signera dokumentet med en digital signatur.</DigitalSignature>
+    <DitheringType>Ditheringen av svartvita bilder: None, Ordered eller Floyd-Steinberg.</DitheringType>
+    <DotMatrixControlCodes>Visa eller dölj skrivarens styrkoder.</DotMatrixControlCodes>
+    <DotMatrixFitToPaper>Anpassa till papperet</DotMatrixFitToPaper>
+    <DotMatrixGreenbar>Skugga varannan grupp om tre rader.</DotMatrixGreenbar>
+    <DotMatrixGreenbarTitle>Gröna ränder</DotMatrixGreenbarTitle>
+    <DotMatrixIssues>Problem: {0}</DotMatrixIssues>
+    <DotMatrixLongLines>Rader förbi papperskanten vid kolumn {0}: {1}.</DotMatrixLongLines>
+    <DotMatrixMode>Visa i Dot-Matrix läge.</DotMatrixMode>
+    <DotMatrixPageDrift>Utan sidmatning förskjuts sidorna från perforeringen.</DotMatrixPageDrift>
+    <DotMatrixPosition>Rad {0}, kolumn {1}</DotMatrixPosition>
+    <DotMatrixReadyToPrint>Klar för utskrift</DotMatrixReadyToPrint>
+    <DotMatrixReplacedCharacters>Tecken som den här kodningen ersätter: {0}.</DotMatrixReplacedCharacters>
+    <DotMatrixRuler>Visa eller dölj linjalen och radnumren.</DotMatrixRuler>
+    <DotMatrixSettings>Visa eller dölj inställningarna.</DotMatrixSettings>
+    <DotMatrixSheetNofM>Ark {0} av {1}</DotMatrixSheetNofM>
+    <DotMatrixSwitchTo>Växla till {0}</DotMatrixSwitchTo>
+    <DotMatrixTurnOn>Aktivera</DotMatrixTurnOn>
+    <DotMatrixUnicodeEncoding>De flesta matrisskrivare förstår inte Unicode.</DotMatrixUnicodeEncoding>
+    <DotMatrixUseSimpleBorders>Använd enkla kantlinjer</DotMatrixUseSimpleBorders>
+    <DrawBorder>Rita komponenternas kanter med ramtecken.</DrawBorder>
     <Edit>Redigera komponent.</Edit>
     <EmbeddedFonts>Inkludera typsnittsinformation i PDF-filen.</EmbeddedFonts>
-    <EmbeddedImageData>Inkludera bilder direkt i HTML-filen.</EmbeddedImageData>
-    <Encoding>Koda rapporttexten efter export.</Encoding>
-    <EncodingData>Koda datafilen.</EncodingData>
-    <EncryptionKeyLength>Längd på krypteringsnyckel. Ju längre nyckeln är, destu svårare att dekryptera dokumentet. Det ger högre dokumentsäkerhet.</EncryptionKeyLength>
-    <ExportDataOnly>Exportera endast databand (tabellkomponent, hierarkiskt band).</ExportDataOnly>
-    <ExportEachPageToSheet>Exportera varje rapportsida som ett separat Excelark.</ExportEachPageToSheet>
-    <ExportMode>Applicera filtervillkor under export. Endast data - endast databand (tabellkomponent, hierarkiskt band) kommer att exporteras. Data och huvud/fot - databand (tabellkomponent, hierarkiskt band) och deras huvud/fötter kommer att exporteras. Alla band - Alla rapportband kommer att exporteras.</ExportMode>
-    <ExportModeHtml>Processen för att markera HTML-sida.</ExportModeHtml>
-    <ExportModeRtf>Presentation av rapportdata efter export. Tabellen - rapporten kommer att se ut som en tabell där varje komponent är en tabellcell. Ram - varje komponent kommer att se ut som en ram, men utankoppling mellan dem.</ExportModeRtf>
-    <ExportObjectFormatting>Applicera formattering på exporterat data från databand (tabellkomponent, hierarkiskt band).</ExportObjectFormatting>
+    <EmbeddedFontsHtml>Bädda in typsnittsfilerna i HTML-filen: inga, endast anpassade eller alla typsnitt som används i rapporten.</EmbeddedFontsHtml>
+    <EmbeddedFontsOffice>Bädda in typsnittsfilerna i den exporterade filen.</EmbeddedFontsOffice>
+    <EmbeddedImageData>Bädda in bilderna direkt i HTML-filen.</EmbeddedImageData>
+    <Encoding>Kodningen av den exporterade texten.</Encoding>
+    <EncodingData>Kodningen av datafilen.</EncodingData>
+    <EncryptionKeyLength>Krypteringsnyckelns längd: ju längre nyckel, desto svårare är det att dekryptera dokumentet.</EncryptionKeyLength>
+    <EncryptionMethod>Krypteringsalgoritmen och längden på dess nyckel: ju starkare metod, desto svårare är det att dekryptera dokumentet.</EncryptionMethod>
+    <ExportDataOnly>Exportera endast databanden: tabellkomponenten och det hierarkiska bandet.</ExportDataOnly>
+    <ExportEachPageToSheet>Exportera varje rapportsida till ett eget Excel-blad.</ExportEachPageToSheet>
+    <ExportMode>Banden som hamnar i filen: Endast data tar med databanden (tabellkomponenten, det hierarkiska bandet), Data och Sidhuvud/Fot lägger till deras huvuden och fötter, Alla band tar med alla band.</ExportMode>
+    <ExportModeHtml>Uppmärkningen av HTML-sidan.</ExportModeHtml>
+    <ExportModeRtf>Rapportens layout efter exporten: Tabell placerar varje komponent i en tabellcell, Ram placerar varje komponent i en egen ram, utan koppling mellan dem.</ExportModeRtf>
+    <ExportObjectFormatting>Behåll formateringen av data från databanden (tabellkomponenten, det hierarkiska bandet).</ExportObjectFormatting>
     <ExportPageBreaks>Visa ram på rapportsidor i Excelarket.</ExportPageBreaks>
-    <ExportRtfTextAsImage>Konvertera RTF-text till bild. Om detta val aktiveras så kommer RichText konverteras till enklare format som stödjs av PDF formatet vid export. RichText med komplex formattering (inbakade bilder,tabeller) kan inte alltid konverteras korrekt. I dessa fall är det rekommenderat att aktivera detta val.</ExportRtfTextAsImage>
-    <Find>Sök text i rapport.</Find>
-    <FullScreen>Fullskärmsvisning.</FullScreen>
-    <GetCertificateFromCryptoUI>Använd gränssnittet till systemets krypteringsbibliotek.</GetCertificateFromCryptoUI>
-    <ImageCompressionMethod>Kompressionsmetod: JPEG - kan ge kvalitetsförlust, Flat – ingen kvalitetsförlust, Enkel, Ordnad, FloydSt - bilder blir i svart/vitt.</ImageCompressionMethod>
-    <ImageFormat>Bildformatet i färdig fil.</ImageFormat>
-    <ImageQuality>Möjliggör val av kvaliet/storlek på filen. Ju högre kvalitet, destu större fil.</ImageQuality>
-    <ImageQualityPdf>Detta val är endast möjligt för JPEG-komprimeringoch gör att du kan välja kvaliet/storlek på filen. Ju högre kvalitet, destu större fil.</ImageQualityPdf>
-    <ImageResolution>Antal pixel per tum. Högre antal pixel ger bättre bildkvalitet. Storleken på filen blir mycket större.</ImageResolution>
-    <ImageType>Färgschemat för bilden: färg - bilden kommer efter export att stämma överens med bilden i viewern; gråskala – bilden kommer efter export att vara i gråskala; svart/vit - bilden kommer endast att vara svart/vit. Notera att svart/vit har tre modes Ingen, Ordnad, FloydSt.</ImageType>
-    <KillSpaceLines>Ta bort svarta linjer (rader) i dokumentet.</KillSpaceLines>
-    <MultipleFiles>Varje rapport kan vara en separat fil.</MultipleFiles>
-    <Open>Öppna tidigare sparad rapport i förhandsvisningsfönster.</Open>
-    <OpenAfterExport>Öppna skapat dokument automatiskt (efter export) med hjälp av standardprogrammet för aktuell filtyp.</OpenAfterExport>
-    <OwnerPassword>Lösenordet för att få behörighet att arbeta med filen.</OwnerPassword>
-    <PageAll>Behandla alla rapportsidor.</PageAll>
-    <PageDelete>Radera markerad sida i rapporten.</PageDelete>
-    <PageDesign>Redigera markerad sida med Report Designer.</PageDesign>
-    <PageFirst>Gå till första sidan i rapport.</PageFirst>
-    <PageGoTo>Gå till angiven sida i rapport.</PageGoTo>
-    <PageLast>Gå till sista sidan i rapport.</PageLast>
-    <PageNew>Lägg till sida i rapport.</PageNew>
-    <PageNext>Gå till nästa sida i rapport.</PageNext>
-    <PagePrevious>Gå till föregående sida i rapport.</PagePrevious>
-    <PageSize>Ändra parametrar för sida i rapport.</PageSize>
-    <Parameters>Visar parameterpanelen för parametrar för att rendera rapport.</Parameters>
-    <PdfACompliance>Stöd för standard för långtidsarkivering och lagring av digitala dokument.</PdfACompliance>
-    <PdfUniversalAccessibility>Stöd för standarden för allmänt tillgängliga elektroniska dokument och information.</PdfUniversalAccessibility>
-    <Print>Skriv ut rapport.</Print>
-    <PutFeedPageCode>Mata sidor i det färdiga dokumentet med specialtecken.</PutFeedPageCode>
-    <RangePages>Antal sidor att behandla. Du kan definiera om en enskild sida, ett antal sidor (kommatecken som separator), en sekvens av sidor genom att ange startsida och slutsida separerade med ett "-". Exempel: 1,3,5-12.</RangePages>
-    <RemoveEmptySpaceAtBottom>Minimera tomma utrymmen på botten av sidan.</RemoveEmptySpaceAtBottom>
-    <Resources>Visar resurspanel</Resources>
-    <RestrictEditing>Begränsningar för ändringar i ett Worddokument</RestrictEditing>
-    <Save>Spara rapport för framtida användning.</Save>
-    <ScaleHtml>Storleken (skalan) på rapportsidor och komponenter efter export.</ScaleHtml>
-    <ScaleImage>Storleken (skalan) på rapport efter export. Lägre skala ger större antal pixel per tum och tvärt om.</ScaleImage>
-    <SendEMail>Skicka rapport som e-post.</SendEMail>
-    <Separator>Separator mellan data i CSV-fil.</Separator>
-    <SkipColumnHeaders>Aktivera/avaktivera kolumnhuvud.</SkipColumnHeaders>
-    <StandardPdfFonts>14 standard Adobe typsnitt. Om detta val aktiveras så kommer endast 14 standardtypsnitt att användas i PDF-filen. Alla rapporttypsnitt konverteras till något av dessa 14.</StandardPdfFonts>
-    <SubjectNameString>Certifikatidentifierare. Identifieraren är namnet på certifikatägaren (en hel rad) eller en del av namnet (del av rad).</SubjectNameString>
-    <Thumbnails>Visa ikoner som kan användas för snabb navigation för att välja den rapport du vill hoppa till.</Thumbnails>
-    <TiffCompressionScheme>Kompression för TIFF-fil.</TiffCompressionScheme>
-    <ToolEditor>Detta verktyg gör det möjigt att redigera innehåll i textkomponenter direkt i rapportviewern.</ToolEditor>
-    <TypeExport>Filen som rapporten konverteras till.</TypeExport>
+    <ExportRtfTextAsImage>Exportera RTF-texten som en bild. Slå på för formaterad text med bilder eller tabeller, som inte alltid omvandlas korrekt till PDF-text.</ExportRtfTextAsImage>
+    <Find>Sök text.</Find>
+    <FullScreen>Visa i fullskärm.</FullScreen>
+    <GetCertificateFromCryptoUI>Välj certifikatet i fönstret för systemets kryptografibibliotek.</GetCertificateFromCryptoUI>
+    <ImageCompressionMethod>Komprimeringen av bilderna: JPEG kan försämra kvaliteten, Flate bevarar den, och Simple, Ordered och Floyd-Steinberg gör bilderna svartvita.</ImageCompressionMethod>
+    <ImageFormat>Formatet på bilderna i den exporterade filen.</ImageFormat>
+    <ImageQuality>Balansen mellan bildkvalitet och filstorlek: ju högre kvalitet, desto större fil.</ImageQuality>
+    <ImageQualityPdf>Balansen mellan bildkvalitet och filstorlek vid JPEG-komprimering: ju högre kvalitet, desto större fil.</ImageQualityPdf>
+    <ImageResolution>Antalet pixlar per tum: ju fler pixlar, desto bättre bilder och desto större fil.</ImageResolution>
+    <ImageResolutionMode>Hur upplösningen tillämpas på bilder: exakt, endast för att minska större bilder eller inte alls.</ImageResolutionMode>
+    <ImageType>Bildens färger: Färg motsvarar bilden i visaren, Gråskala använder gråtoner, Monokrom använder endast svart och vitt i ett av tre ditheringlägen.</ImageType>
+    <KeepProportions>Behåll proportionerna.</KeepProportions>
+    <KillSpaceGraphLines>Ta bort raderna som bara innehåller kantlinjer och mellanslag.</KillSpaceGraphLines>
+    <KillSpaceLines>Ta bort de tomma raderna från dokumentet.</KillSpaceLines>
+    <MultipleFiles>Exportera varje rapportsida till en separat fil.</MultipleFiles>
+    <Open>Öppna en rapport.</Open>
+    <OpenAfterExport>Öppna den exporterade filen i programmet som är kopplat till filtypen.</OpenAfterExport>
+    <OwnerPassword>Lösenordet som krävs för att ändra dokumentets behörigheter.</OwnerPassword>
+    <PageAll>Alla sidor i rapporten.</PageAll>
+    <PageBands>Sidhuvudena och sidfötterna som hamnar i dokumentet: inga, det första sidhuvudet och den sista sidfoten, eller alla.</PageBands>
+    <PageDelete>Radera markerad sida.</PageDelete>
+    <PageDesign>Redigera sidan i designern.</PageDesign>
+    <PageFirst>Gå till första sidan.</PageFirst>
+    <PageGoTo>Gå till angiven sida.</PageGoTo>
+    <PageLast>Gå till sista sidan.</PageLast>
+    <PageNew>Lägg till en ny sida.</PageNew>
+    <PageNext>Gå till nästa sida.</PageNext>
+    <PagePrevious>Gå till föregående sida.</PagePrevious>
+    <PageSize>Ändra sidinställningarna.</PageSize>
+    <Parameters>Visa parametrar.</Parameters>
+    <PdfACompliance>Följ PDF/A-standarden för långtidsarkivering av dokument.</PdfACompliance>
+    <PdfUniversalAccessibility>Följ PDF/UA-standarden för dokument som är tillgängliga för alla.</PdfUniversalAccessibility>
+    <Print>Skriv ut rapporten.</Print>
+    <PutFeedPageCode>Börja varje sida på ett nytt ark med ett sidmatningstecken.</PutFeedPageCode>
+    <RangePages>Sidintervallet: en sida, en lista avgränsad med kommatecken eller ett intervall med bindestreck, till exempel 1,3,5-12.</RangePages>
+    <RangePagesField>Sidorna som exporteras: lämna fältet tomt för alla sidor, eller skriv sidor och intervall åtskilda med kommatecken, till exempel 1, 3, 5-12. Knappen ”Nuvarande” fyller i den aktuella sidan.</RangePagesField>
+    <RebuildReport>Bygger rapporten på nytt för den nya sidan, så att data fyller de nya sidorna. Utan detta ändras bara storleken på redan byggda sidor. Inte tillgängligt för ett dokument som öppnats från en fil.</RebuildReport>
+    <RemoveEmptySpaceAtBottom>Minska det tomma utrymmet längst ned på sidorna.</RemoveEmptySpaceAtBottom>
+    <Resources>Visa resurser.</Resources>
+    <RestrictEditing>Begränsningarna för ändring av dokumentet.</RestrictEditing>
+    <Save>Spara rapporten.</Save>
+    <ScaleContent>Ändrar storlek på komponenterna tillsammans med sidan. Utan detta behåller de sin storlek och placering.</ScaleContent>
+    <ScaleHtml>Skalan på rapportens sidor och element i den exporterade filen.</ScaleHtml>
+    <ScaleImage>Rapportens skala i bilden: ju större skala, desto större bild.</ScaleImage>
+    <SendEMail>Skicka rapporten via e-post.</SendEMail>
+    <Separator>Tecknet som avgränsar data i CSV-filen.</Separator>
+    <SkipColumnHeaders>Ta inte med kolumnrubrikerna i filen.</SkipColumnHeaders>
+    <StandardPdfFonts>Använd endast de 14 standardteckensnitten från Adobe: alla teckensnitt i rapporten ersätts med dem.</StandardPdfFonts>
+    <SubjectNameString>Certifikatet att signera med: ägarens fullständiga namn eller en del av det.</SubjectNameString>
+    <Thumbnails>Visa sidminiatyrer.</Thumbnails>
+    <TiffCompressionScheme>Komprimeringen av TIFF-filen.</TiffCompressionScheme>
+    <ToolEditor>Redigera de redigerbara komponenterna.</ToolEditor>
+    <ToolSignature>Signera på de markerade platserna.</ToolSignature>
+    <TypeExport>Typen av fil som rapporten omvandlas till.</TypeExport>
     <UnsafeCompilation1>Det här dokumentet använder kompileringsprocessen. I vissa fall kan detta vara osäkert. Därför laddas dokumentet i säkert läge för att minimera eventuella risker.</UnsafeCompilation1>
     <UnsafeCompilation2>Om du behöver att detta dokument används i sin ursprungliga form, kontakta dina utvecklare.</UnsafeCompilation2>
-    <UseDefaultSystemEncoding>Använd systemkodning som standard eller specificera kodning som används som standard.</UseDefaultSystemEncoding>
-    <UseOnePageHeaderAndFooter>Definiera sidbandens huvud och fot som huvud och fot i MS Word dokument.</UseOnePageHeaderAndFooter>
-    <UsePageHeadersAndFooters>Definiera bandens sidhuvud och sidfot som huvud och fot i MS Word.</UsePageHeadersAndFooters>
+    <UnsafeCompilationTitle>Dokumentet öppnas i felsäkert läge</UnsafeCompilationTitle>
+    <UseDefaultSystemEncoding>Använd systemets kodning. Stäng av för att välja en annan.</UseDefaultSystemEncoding>
+    <UseOnePageHeaderAndFooter>Behåll endast ett sidhuvud och en sidfot i Excel-filen i stället för att upprepa dem på varje sida.</UseOnePageHeaderAndFooter>
+    <UsePageHeadersAndFooters>Gör banden Sidhuvud och Sidfot till dokumentets sidhuvud och sidfot.</UsePageHeadersAndFooters>
     <UserPassword>Lösenordet som behövs för att öppna dokumentet.</UserPassword>
-    <UseUnicode>Utökat stöd för att kodning av tecken. Det påverkar intern teckenkodning inom PDF-filen och förbättrar möjligheten att kopiera text från PDF-filen.</UseUnicode>
-    <ViewModeContinuous>Visa alla rapportsidor som ett vertikalt band.</ViewModeContinuous>
-    <ViewModeMultiplePages>Zooma rapporten så att så många sidor som ryms i fönstret visas.</ViewModeMultiplePages>
-    <ViewModeSinglePage>Visa en sida i förhandsgranskningsfönstret.</ViewModeSinglePage>
-    <ZoomMultiplePages>Zooma rapporten så att markerade sidor ryms i fönstret.</ZoomMultiplePages>
-    <ZoomOnePage>Zooma rapporten så att en sida fyller hela fönstret.</ZoomOnePage>
-    <ZoomPageWidth>Zooma rapporten så att bredden på sidan är samma som bredden på fönstret.</ZoomPageWidth>
-    <ZoomTwoPages>Zooma rapporten så att två sidor ryms i fönstret.</ZoomTwoPages>
-    <ZoomTxt>Rapportens storlek (skala): X - ändra horisontell skala, Y - ändra vertikal skala.</ZoomTxt>
+    <UseUnicode>Lagra tecknen som Unicode i PDF-filen så att texten kopieras korrekt.</UseUnicode>
+    <ViewModeContinuous>Visa alla sidor som ett band.</ViewModeContinuous>
+    <ViewModeMultiplePages>Visa flera sidor.</ViewModeMultiplePages>
+    <ViewModeSinglePage>Visa en enda sida.</ViewModeSinglePage>
+    <ZoomMultiplePages>Anpassa flera sidor.</ZoomMultiplePages>
+    <ZoomOnePage>Anpassa en sida.</ZoomOnePage>
+    <ZoomPageWidth>Anpassa sidbredden.</ZoomPageWidth>
+    <ZoomTwoPages>Anpassa två sidor.</ZoomTwoPages>
+    <ZoomTxt>Skalan på rapportens text: X vågrätt, Y lodrätt.</ZoomTxt>
   </HelpViewer>
   <Interface>
     <Mouse>Mus</Mouse>
@@ -2517,8 +2673,13 @@
   </MathFormula>
   <Messages>
     <ChangeRequestTimeout>Tidsgränsen för SQL-frågor överskrider tidsgränsen för rapportdesignern. Ställ in tidsgränsen för designerkomponenten till minst {0} sekunder.</ChangeRequestTimeout>
+    <DatabaseAlreadyExists>Databasen finns redan</DatabaseAlreadyExists>
+    <DatabaseAlreadyExistsAddTables>Det finns redan en databas med det här namnet. Vill du lägga till tabeller i den?</DatabaseAlreadyExistsAddTables>
     <DatabaseTypeChangeWarning>Var försiktig! Den här funktionen konverterar datakällan till {0}. För att data ska kunna hämtas korrekt måste alla tabell- och kolumnnamn stämma överens. Frågor konverteras inte. Vill du fortsätta?</DatabaseTypeChangeWarning>
+    <DeleteColumnPermanently>Vill du verkligen ta bort den markerade kolumnen '{0}'? Kolumnen och alla dess data tas bort permanent och kan inte återställas.</DeleteColumnPermanently>
     <DoNotShowAgain>Visa inte igen</DoNotShowAgain>
+    <ImportNotComplete>Importen är inte klar</ImportNotComplete>
+    <ImportNotCompleteStop>Dataimporten är inte klar ännu. Vill du stoppa den?</ImportNotCompleteStop>
     <LatexFormat>LaTeX-formatet används för att visa matematiska formler.</LatexFormat>
     <MessageTimeOutExpired>Kommandots tidsgräns har löpt ut!</MessageTimeOutExpired>
     <MustBeFile>Måste vara en {0}-fil.</MustBeFile>
@@ -2528,7 +2689,9 @@
     <ShareYourReportYouShouldSave>För att dela din rapport bör du spara rapporten till Stimulsoft Cloud!</ShareYourReportYouShouldSave>
     <SwitchingBetweenModes>Om du växlar mellan lägen går ändringarna förlorade. Vill du fortsätta?</SwitchingBetweenModes>
     <SwitchParametersOrientation>Ändra värdet på rapportegenskapen 'ParametersOrientation' till '{0}' för att visa denna kategori i parameterpanelen.</SwitchParametersOrientation>
-    <TextRegistrationSuccessfully>Ett sista steg för att slutföra din registrering! E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bekräfta din registrering. För att slutföra registreringen, följ länken i e-postmeddelandet du fick.</TextRegistrationSuccessfully>
+    <TextRegistrationSuccessfully>Ett sista steg för att slutföra din registrering!
+
+E-postmeddelandet har skickats till "{0}". Det innehåller en länk för att bekräfta din registrering. För att slutföra registreringen, följ länken i e-postmeddelandet du fick.</TextRegistrationSuccessfully>
     <ThisFieldIsNotSpecified>Det här fältet är inte angivet!</ThisFieldIsNotSpecified>
     <ThisFunctionEmbedsAllReportDataToTheReport>Den här funktionen bäddar in all rapportdata i rapportens resurser och gör din rapport fristående. Var försiktig! Alla dina datainställningar kommer att ändras och kan inte återställas. Gör först en säkerhetskopia av din rapport.{0}Är du säker?</ThisFunctionEmbedsAllReportDataToTheReport>
     <YouNeedToLoginFirstToStartUsingTheSoftware>Du måste logga in först för att börja använda programvaran. Programmet stängs om du stänger inloggningsformuläret.</YouNeedToLoginFirstToStartUsingTheSoftware>
@@ -2550,7 +2713,7 @@
     <ActivationServerIsNotAvailableNow>Stimulsofts aktiveringsserver är inte tillgänglig just nu! Försök igen senare.</ActivationServerIsNotAvailableNow>
     <ActivationServerVersionNotAllowed>Du kan inte aktivera denna version av Stimulsoft Server eftersom ditt prenumerationsprogram har upphört! Logga in på ditt konto och kontrollera vilken version av Stimulsoft Server du kan installera och aktivera.</ActivationServerVersionNotAllowed>
     <ActivationSomeTroublesOccurred>Ett fel uppstod under aktiveringen. Försök igen senare.</ActivationSomeTroublesOccurred>
-    <ActivationTrialExpired>Du kan fortsätta använda Stimulsoft Designer genom att köpa programvaran.</ActivationTrialExpired>
+    <ActivationTrialExpired>Du kan fortsätta använda Stimulsoft-produkterna genom att köpa programvaran.</ActivationTrialExpired>
     <ActivationTrialExtend1>Om du är intresserad av att förlänga din provperiod, vänligen</ActivationTrialExtend1>
     <ActivationTrialExtend2>berätta varför.</ActivationTrialExtend2>
     <ActivationUserNameOrPasswordIsWrong>Ditt användarnamn (E-post) eller lösenord är felaktigt!</ActivationUserNameOrPasswordIsWrong>
@@ -2582,8 +2745,11 @@
     <AuthRoleNameIsSystemRole>Rollen med det angivna namnet "{0}" är en systemroll!</AuthRoleNameIsSystemRole>
     <AuthSendMessageWithInstructions>Ett meddelande med ytterligare instruktioner har skickats till "{0}"!</AuthSendMessageWithInstructions>
     <AuthTokenIsNotCorrect>Token är inte korrekt!</AuthTokenIsNotCorrect>
+    <AuthTwoFactorCodeIsNotCorrect>Koden för tvåfaktorsautentisering är felaktig!</AuthTwoFactorCodeIsNotCorrect>
+    <AuthTwoFactorCodeIsRequired>Koden för tvåfaktorsautentisering krävs!</AuthTwoFactorCodeIsRequired>
+    <AuthTwoFactorIsExpired>Tvåfaktorsautentiseringen har gått ut. Logga in igen!</AuthTwoFactorIsExpired>
     <AuthUserHasLoggedOut>Du har loggat ut!</AuthUserHasLoggedOut>
-    <AuthUserHasLoggedOutPrevDevice>Du har loggats ut eftersom en inloggning upptäcktes från en annan enhet!</AuthUserHasLoggedOutPrevDevice>
+    <AuthUserHasLoggedOutPrevDevice>Någon loggade in på ditt konto från en annan enhet. Logga in igen för att fortsätta.</AuthUserHasLoggedOutPrevDevice>
     <AuthUserNameAlreadyExists>Användarnamnet (e-post) används redan!</AuthUserNameAlreadyExists>
     <AuthUserNameEmailIsBlocked>Den här e-postadressen kan inte användas!</AuthUserNameEmailIsBlocked>
     <AuthUserNameIsNotSpecified>Användarnamnet (e-post) är inte angivet!</AuthUserNameIsNotSpecified>
@@ -2595,12 +2761,15 @@
     <CertificateNotFound>Certifikatet hittades inte!</CertificateNotFound>
     <CommandTimeOut>Väntetiden för bearbetning av kommandot har löpt ut!</CommandTimeOut>
     <Congratulations>Grattis!</Congratulations>
+    <ContentNeedsAdditionalPackage>Det här innehållet kräver ett extra paket</ContentNeedsAdditionalPackage>
     <DeveloperInformation>Utvecklarinformation</DeveloperInformation>
     <EndDateShouldBeGreaterThanCurrentDate>Slutdatumet måste vara senare än det aktuella datumet!</EndDateShouldBeGreaterThanCurrentDate>
     <EndDateShouldBeGreaterThanStartDate>Slutdatumet måste vara senare än startdatumet!</EndDateShouldBeGreaterThanStartDate>
     <Error>Fel</Error>
     <ExecutionError>Körningsfel</ExecutionError>
     <ExpressionValidationFailed>Valideringen av uttrycket misslyckades.</ExpressionValidationFailed>
+    <FileCreatedInNewerVersion>Den här filen kräver version {0} för att öppnas, men du använder version {1}. Uppdatera programvaran.</FileCreatedInNewerVersion>
+    <FileNeedsNewerVersion>Programvaran är inaktuell</FileNeedsNewerVersion>
     <GracePeriod>Respitperioden för din prenumeration löper ut om {0} dagar.</GracePeriod>
     <IsIdentical>"{0}" och "{1}" är identiska.</IsIdentical>
     <IsNotAuthorized>Ingen åtkomst till "{0}"!</IsNotAuthorized>
@@ -2625,6 +2794,7 @@
     <MinimumValue>Minimalt är {0}.</MinimumValue>
     <NewDesignerAvailable>Stimulsoft Designer {0} är tillgänglig.</NewDesignerAvailable>
     <NewProduct>Den nya produkten har lagts till i din prenumeration!</NewProduct>
+    <NewProductAddedToSubscription>En ny produkt har lagts till i din prenumeration</NewProductAddedToSubscription>
     <NewVersionsAvailable>Ny version</NewVersionsAvailable>
     <NotificationConnectPackage>Anslut paketet "{0}" för korrekt funktion.</NotificationConnectPackage>
     <NotificationFailed>Misslyckat resultat!</NotificationFailed>
@@ -2636,6 +2806,7 @@
     <NotificationItemExtraComponentRequired>Ytterligare komponent krävs</NotificationItemExtraComponentRequired>
     <NotificationItemInstallToRunWebView>Installera WebView2 Runtime för att köra Web Content-elementet korrekt.</NotificationItemInstallToRunWebView>
     <NotificationItemInstallWebView>Installera WebView2 Runtime för att arbeta korrekt med Blockly-redigeraren.</NotificationItemInstallWebView>
+    <NotificationItemInstallWebViewStimulAI>Installera WebView2 Runtime för att arbeta med StimulAI.</NotificationItemInstallWebViewStimulAI>
     <NotificationItemRestore>Objekten återställs.</NotificationItemRestore>
     <NotificationItemRestoreComplete>Objekten har återställts korrekt.</NotificationItemRestoreComplete>
     <NotificationItemTransfer>Objekten överförs.</NotificationItemTransfer>
@@ -2674,6 +2845,10 @@
     <OutOfRange>Utanför intervallet ("{0}")!</OutOfRange>
     <ParsingCommandException>Ett undantag vid bearbetning av kommandot i den angivna xml:en: {0}</ParsingCommandException>
     <PleaseLogin>Logga in med dina Stimulsoft-kontouppgifter eller registrera ett nytt konto innan du publicerar rapporten.</PleaseLogin>
+    <PropertyValueIsNotValid>Egenskapsvärdet är inte giltigt</PropertyValueIsNotValid>
+    <PurchaseSubscriptionBeforeTrialEnds>Köp en prenumeration eller lägg till din licensnyckel i programmet för att fortsätta använda Stimulsoft-produkterna efter testperioden.</PurchaseSubscriptionBeforeTrialEnds>
+    <PurchaseSubscriptionDesignerTrialEnds>Köp en prenumeration för att fortsätta använda Stimulsoft-produkterna efter testperioden.</PurchaseSubscriptionDesignerTrialEnds>
+    <PurchaseSubscriptionTrialExpired>Köp en prenumeration eller lägg till din licensnyckel i programmet för att fortsätta använda Stimulsoft-produkterna. När du stänger det här fönstret stängs även programmet.</PurchaseSubscriptionTrialExpired>
     <QuotaMaximumComputingCyclesCountExceeded>Maximalt antal beräkningscykler överskridet.</QuotaMaximumComputingCyclesCountExceeded>
     <QuotaMaximumDataRowsCountExceeded>Maximalt antal datarader i en datakälla överskridet.</QuotaMaximumDataRowsCountExceeded>
     <QuotaMaximumFileSizeExceeded>Maximal filstorlek överskriden.</QuotaMaximumFileSizeExceeded>
@@ -2684,18 +2859,26 @@
     <QuotaMaximumResourceSizeExceeded>Maximal resursstorlek överskriden.</QuotaMaximumResourceSizeExceeded>
     <QuotaMaximumUsersCountExceeded>Maximalt antal användare överskridet.</QuotaMaximumUsersCountExceeded>
     <QuotaMaximumWorkspacesCountExceeded>Maximalt antal arbetsytor överskridet.</QuotaMaximumWorkspacesCountExceeded>
+    <RenewSubscriptionBeforeGracePeriodEnds>Din prenumeration på {0} har upphört. Förnya den innan respitperioden tar slut.</RenewSubscriptionBeforeGracePeriodEnds>
+    <RenewSubscriptionToGetNewVersions>Förnya prenumerationen på {0} för att hålla dig uppdaterad med löpande förbättringar.</RenewSubscriptionToGetNewVersions>
+    <RenewSubscriptionToGetNewVersionsAgain>Förnya prenumerationen på {0} för att få nya versioner igen.</RenewSubscriptionToGetNewVersionsAgain>
     <SchedulerCantRunItSelf>Schemaläggaren kan inte köra sig själv!</SchedulerCantRunItSelf>
+    <SeatLimitUpgradeBeforeDate>Din prenumeration används på fler utvecklarplatser än den omfattar. Uppgradera din plan före {0} för att fortsätta arbeta utan avbrott.</SeatLimitUpgradeBeforeDate>
+    <SeatLimitUpgradeToContinue>Din prenumeration används på fler utvecklarplatser än den omfattar. Uppgradera din plan för att fortsätta. När du stänger det här fönstret stängs även programmet.</SeatLimitUpgradeToContinue>
     <SessionTimeOut>Sessionstimeout</SessionTimeOut>
     <SnapshotAlreadyProcessed>Rapportögonblicksbilden har redan bearbetats!</SnapshotAlreadyProcessed>
     <SpecifiedItemIsNot>Det angivna objektet är inte "{0}"!</SpecifiedItemIsNot>
+    <SubscriptionEndedBeforeVersion>Din underhållsperiod upphörde {0}, innan version {1} släpptes. Förnya prenumerationen för att fortsätta använda de senaste versionerna utan avbrott.</SubscriptionEndedBeforeVersion>
     <SubscriptionExpired>Din prenumeration har upphört!</SubscriptionExpired>
     <SubscriptionExpiredDate>Din prenumeration upphör den {0}</SubscriptionExpiredDate>
     <SubscriptionExpiredDays>Upphör om {0} dagar</SubscriptionExpiredDays>
     <SubscriptionExpiredExt>Din prenumeration har upphört. Uppdatera din prenumeration för att få den senaste versionen.</SubscriptionExpiredExt>
     <SubscriptionExpiredShort>Prenumerationen har löpt ut</SubscriptionExpiredShort>
+    <SubscriptionIsActiveUntil>Din prenumeration på {0} gäller nu till och med {1}.</SubscriptionIsActiveUntil>
     <SubscriptionLimitExceeded>Din prenumeration har överskridit gränsen för utvecklarplatser. Programmet kommer att stängas. Uppgradera din plan för att fortsätta.</SubscriptionLimitExceeded>
     <SubscriptionLimitTitle>Prenumerationsgräns</SubscriptionLimitTitle>
     <SubscriptionLimitWarning>Din prenumeration använder fler utvecklarplatser än tillåtet. Överväg att uppgradera din plan för att kunna fortsätta arbeta utan avbrott.</SubscriptionLimitWarning>
+    <SubscriptionNowIncludes>Din prenumeration omfattar nu {0}. Tack för att du valde Stimulsoft.</SubscriptionNowIncludes>
     <SubscriptionsOut10>10 dagar kvar tills prenumerationen upphör!</SubscriptionsOut10>
     <SubscriptionsOut20>Prenumerationsperioden löper ut om 20 dagar!</SubscriptionsOut20>
     <SuccessfullyRenewed>Din prenumeration har uppdaterats!</SuccessfullyRenewed>
@@ -2711,11 +2894,22 @@
     <VersionCreatedFromItem>Skapad från objektet "{0}".</VersionCreatedFromItem>
     <VersionLoadedFromFile>Inläst från filen "{0}".</VersionLoadedFromFile>
     <VersionNewItemCreation>Skapande av nytt objekt.</VersionNewItemCreation>
+    <VersionNotInSubscription>Den här versionen täcks inte av din prenumeration</VersionNotInSubscription>
     <Warning>Varning</Warning>
     <WindowClosePreventWhileUploading>Vissa filer laddas fortfarande upp. Om du stänger sidan går de förlorade. Är du säker på att du vill stänga sidan?</WindowClosePreventWhileUploading>
     <WithSpecifiedKeyIsNotFound>"{0}" med den angivna nyckeln hittades inte!</WithSpecifiedKeyIsNotFound>
     <WouldYouLikeToUpdateNow>Vill du uppdatera nu?</WouldYouLikeToUpdateNow>
+    <YouHaveBeenLoggedOut>Du har loggats ut</YouHaveBeenLoggedOut>
+    <YourGracePeriodEndsInDays>Din respitperiod upphör om {0} dagar</YourGracePeriodEndsInDays>
+    <YourSubscriptionEndsInDays>Din prenumeration upphör om {0} dagar</YourSubscriptionEndsInDays>
+    <YourSubscriptionHasBeenBlocked>Din prenumeration har blockerats</YourSubscriptionHasBeenBlocked>
+    <YourSubscriptionHasBeenRenewed>Din prenumeration har förnyats</YourSubscriptionHasBeenRenewed>
+    <YourSubscriptionHasExpired>Din prenumeration har upphört</YourSubscriptionHasExpired>
+    <YourSubscriptionNeedsAttention>Din prenumeration behöver åtgärdas</YourSubscriptionNeedsAttention>
     <YourTimeSessionHasExpired>Din tidssession har upphört!</YourTimeSessionHasExpired>
+    <YourTrialEndsInDays>Din testversion upphör om {0} dagar</YourTrialEndsInDays>
+    <YourTrialEndsToday>Din testversion upphör i dag</YourTrialEndsToday>
+    <YourTrialEndsTomorrow>Din testversion upphör i morgon</YourTrialEndsTomorrow>
     <YourTrialHasExpired>Din testversion har upphört</YourTrialHasExpired>
     <YourTrialWillExpire>Din testversion upphör om {0} dagar.</YourTrialWillExpire>
     <YouUsingTrialVersion>Du använder en testversion!</YouUsingTrialVersion>
@@ -2725,6 +2919,7 @@
     <AssemblyLoadedSuccessfully>Sammansättningen laddades.</AssemblyLoadedSuccessfully>
     <AssemblyNotFound>Kunde inte hitta {0} sammansättningen för att ladda {1} kopplingen!</AssemblyNotFound>
     <Author>Författare</Author>
+    <ChooseDataAdapter>Om du vill ansluta till {0} laddar du ned ett av dessa NuGet-paket.</ChooseDataAdapter>
     <Dependencies>Beroenden:</Dependencies>
     <Download>Ladda ner</Download>
     <DownloadAll>Ladda ner alla</DownloadAll>
@@ -2801,8 +2996,14 @@
     <UserWorkspace>Arbetsyta</UserWorkspace>
   </Permissions>
   <PlacementComponent>
+    <AddContentLeft>Lägg till fältet före texten.</AddContentLeft>
+    <AddContentNewLine>Lägg till fältet på en ny rad.</AddContentNewLine>
+    <AddContentRight>Lägg till fältet efter texten.</AddContentRight>
+    <KeepSeparateComponent>Behåll fältet som en separat komponent.</KeepSeparateComponent>
+    <LeaveComponent>Låt komponenten stå kvar där den är.</LeaveComponent>
     <MoveLeftFreeSpace>Flyttar en kommentar till vänstra sidan av ett ledigt utrymme och ökar höjden på komponenten till samma som det lediga utrymmet.</MoveLeftFreeSpace>
     <MoveRightFreeSpace>Flyttar en kommentar till högra sidan av ett ledigt utrymme och ökar höjden på komponenten till samma som det lediga utrymmet.</MoveRightFreeSpace>
+    <ReplaceContent>Ersätt texten med fältet.</ReplaceContent>
   </PlacementComponent>
   <PromptForm>
     <CacheLoginData>Cacha inloggningsdata för aktuell session</CacheLoginData>
@@ -2883,9 +3084,11 @@
     <SeriesLabelsCategory>Serieetiketter</SeriesLabelsCategory>
     <ShapeCategory>Form</ShapeCategory>
     <Size>Storlek</Size>
+    <SourceCategory>Källa</SourceCategory>
     <SubReportCategory>Delrapport</SubReportCategory>
     <TableCategory>Tabell</TableCategory>
     <TableOfContents>Innehållsförteckning</TableOfContents>
+    <TargetCategory>Mål</TargetCategory>
     <TextAdditionalCategory>Text tillägg</TextAdditionalCategory>
     <TextCategory>Text</TextCategory>
     <TickLabelMajorCategory>Etikett för större skalstreck</TickLabelMajorCategory>
@@ -2912,35 +3115,35 @@
     <AliceBlue>Alice-blå</AliceBlue>
     <AntiqueWhite>Antikvit</AntiqueWhite>
     <Aqua>Vatten</Aqua>
-    <Aquamarine>Aquamarin</Aquamarine>
+    <Aquamarine>Akvamarin</Aquamarine>
     <Azure>Azurblå</Azure>
     <Beige>Beige</Beige>
-    <Bisque>Bisque</Bisque>
+    <Bisque>Kexfärg</Bisque>
     <Black>Svart</Black>
     <BlanchedAlmond>Skållad mandel</BlanchedAlmond>
     <Blue>Blå</Blue>
     <BlueViolet>Blåviolett</BlueViolet>
     <Brown>Brun</Brown>
     <BurlyWood>Kraftig träfärg</BurlyWood>
-    <CadetBlue>Cadet blå</CadetBlue>
+    <CadetBlue>Kadettblå</CadetBlue>
     <Carmine>Karmin</Carmine>
     <Chartreuse>Chartreuse</Chartreuse>
     <Chocolate>Chokladbrun</Chocolate>
     <Coral>Korall</Coral>
-    <CornflowerBlue>Cornflower-blå</CornflowerBlue>
-    <Cornsilk>Cornsilk</Cornsilk>
-    <Crimson>Crimson</Crimson>
+    <CornflowerBlue>Blåklintsblå</CornflowerBlue>
+    <Cornsilk>Majssilke</Cornsilk>
+    <Crimson>Karmosinröd</Crimson>
     <Cyan>Cyan</Cyan>
     <DarkBlue>Mörkblå</DarkBlue>
     <DarkCyan>Mörk cyan</DarkCyan>
-    <DarkGoldenrod>Mörk guldröd</DarkGoldenrod>
+    <DarkGoldenrod>Mörk gullris</DarkGoldenrod>
     <DarkGray>Mörkgrå</DarkGray>
     <DarkGreen>Mörkgrön</DarkGreen>
     <DarkKhaki>Mörkkhaki</DarkKhaki>
     <DarkMagenta>Mörk magenta</DarkMagenta>
-    <DarkOliveGreen>Mörk olivegrön</DarkOliveGreen>
+    <DarkOliveGreen>Mörk olivgrön</DarkOliveGreen>
     <DarkOrange>Mörkorange</DarkOrange>
-    <DarkOrchid>Mörk orkideé</DarkOrchid>
+    <DarkOrchid>Mörk orkidé</DarkOrchid>
     <DarkRed>Mörkröd</DarkRed>
     <DarkSalmon>Mörk laxfärg</DarkSalmon>
     <DarkSeaGreen>Mörk havsgrön</DarkSeaGreen>
@@ -2948,18 +3151,18 @@
     <DarkSlateGray>Mörk skiffergrå</DarkSlateGray>
     <DarkTurquoise>Mörkturkos</DarkTurquoise>
     <DarkViolet>Mörkviolett</DarkViolet>
-    <DeepPink>Krafitgt rosa</DeepPink>
+    <DeepPink>Kraftigt rosa</DeepPink>
     <DeepSkyBlue>Kraftigt himmelsblå</DeepSkyBlue>
     <DimGray>Dimgrå</DimGray>
     <DodgerBlue>Dodger-blå</DodgerBlue>
-    <Firebrick>Firebrick</Firebrick>
+    <Firebrick>Tegelröd</Firebrick>
     <FloralWhite>Blomvit</FloralWhite>
     <ForestGreen>Skogsgrön</ForestGreen>
     <Fuchsia>Fuchsia</Fuchsia>
     <Gainsboro>Gainsboro</Gainsboro>
     <GhostWhite>Spökvit</GhostWhite>
     <Gold>Guld</Gold>
-    <Goldenrod>Guldröd</Goldenrod>
+    <Goldenrod>Gullris</Goldenrod>
     <Gray>Grå</Gray>
     <Green>Grön</Green>
     <GreenYellow>Gröngul</GreenYellow>
@@ -2969,14 +3172,14 @@
     <Indigo>Indigo</Indigo>
     <Ivory>Elfenben</Ivory>
     <Khaki>Khaki</Khaki>
-    <Lavender>Lavender</Lavender>
-    <LavenderBlush>Lavender Blush</LavenderBlush>
+    <Lavender>Lavendel</Lavender>
+    <LavenderBlush>Lavendelrosa</LavenderBlush>
     <LawnGreen>Gräsgrön</LawnGreen>
-    <LemonChiffon>Citron Chiffon</LemonChiffon>
+    <LemonChiffon>Citronchiffong</LemonChiffon>
     <LightBlue>Ljusblå</LightBlue>
     <LightCoral>Ljus korall</LightCoral>
-    <LightCyan>Ljus Cyan</LightCyan>
-    <LightGoldenrodYellow>Ljus guldrödgul</LightGoldenrodYellow>
+    <LightCyan>Ljus cyan</LightCyan>
+    <LightGoldenrodYellow>Ljus gullrisgul</LightGoldenrodYellow>
     <LightGray>Ljusgrå</LightGray>
     <LightGreen>Ljusgrön</LightGreen>
     <LightPink>Ljusrosa</LightPink>
@@ -2990,10 +3193,10 @@
     <LimeGreen>Limegrön</LimeGreen>
     <Linen>Linne</Linen>
     <Magenta>Magenta</Magenta>
-    <Maroon>Maroon</Maroon>
-    <MediumAquamarine>Mellan Aquamarin</MediumAquamarine>
+    <Maroon>Kastanjebrun</Maroon>
+    <MediumAquamarine>Mellanakvamarin</MediumAquamarine>
     <MediumBlue>Mellanblå</MediumBlue>
-    <MediumOrchid>Mellan Orchid</MediumOrchid>
+    <MediumOrchid>Mellanorkidé</MediumOrchid>
     <MediumPurple>Mellan purpur</MediumPurple>
     <MediumSeaGreen>Mellanhavsgrön</MediumSeaGreen>
     <MediumSlateBlue>Mellan skifferblå</MediumSlateBlue>
@@ -3002,29 +3205,29 @@
     <MediumVioletRed>Mellanvioletröd</MediumVioletRed>
     <MidnightBlue>Midnattsblå</MidnightBlue>
     <MintCream>Mint</MintCream>
-    <MistyRose>Misty Rose</MistyRose>
-    <Moccasin>Moccasin</Moccasin>
+    <MistyRose>Dimmig rosa</MistyRose>
+    <Moccasin>Mockasin</Moccasin>
     <NavajoWhite>Navajovit</NavajoWhite>
     <Navy>Marinblå</Navy>
-    <OldLace>Old Lace</OldLace>
+    <OldLace>Gammal spets</OldLace>
     <Olive>Olivgrön</Olive>
-    <OliveDrab>Olive Drab</OliveDrab>
+    <OliveDrab>Matt olivgrön</OliveDrab>
     <Orange>Orange</Orange>
     <OrangeRed>Orangeröd</OrangeRed>
     <Orchid>Orkidé</Orchid>
-    <PaleGoldenrod>Blek guldröd</PaleGoldenrod>
+    <PaleGoldenrod>Blek gullris</PaleGoldenrod>
     <PaleGreen>Blekgrön</PaleGreen>
     <PaleTurquoise>Blek turkos</PaleTurquoise>
     <PaleVioletRed>Blek violetröd</PaleVioletRed>
-    <PapayaWhip>Papaya Whip</PapayaWhip>
+    <PapayaWhip>Papayakräm</PapayaWhip>
     <PeachPuff>Persika</PeachPuff>
     <Peru>Peru</Peru>
     <Pink>Rosa</Pink>
     <Plum>Plommon</Plum>
-    <PowderBlue>Powder Blue</PowderBlue>
+    <PowderBlue>Puderblå</PowderBlue>
     <Purple>Purpur</Purple>
     <Red>Röd</Red>
-    <RosyBrown>Rostbrun</RosyBrown>
+    <RosyBrown>Rosabrun</RosyBrown>
     <RoyalBlue>Kungsblå</RoyalBlue>
     <SaddleBrown>Sadelbrun</SaddleBrown>
     <Salmon>Laxfärg</Salmon>
@@ -3040,8 +3243,8 @@
     <SpringGreen>Vårgrön</SpringGreen>
     <SteelBlue>Stålblå</SteelBlue>
     <Tan>Solbrun</Tan>
-    <Teal>Teal</Teal>
-    <Thistle>Thistle</Thistle>
+    <Teal>Petrolblå</Teal>
+    <Thistle>Tistel</Thistle>
     <Tomato>Tomatröd</Tomato>
     <Transparent>Genomskinlig</Transparent>
     <Turquoise>Turkos</Turquoise>
@@ -3049,7 +3252,7 @@
     <Violet>Violett</Violet>
     <Wheat>Vete</Wheat>
     <White>Vit</White>
-    <WhiteSmoke>Vit röjk</WhiteSmoke>
+    <WhiteSmoke>Vit rök</WhiteSmoke>
     <Yellow>Gul</Yellow>
     <YellowGreen>Gulgrön</YellowGreen>
   </PropertyColor>
@@ -3139,6 +3342,9 @@
     <StiArrowStyleLines>Linjer</StiArrowStyleLines>
     <StiArrowStyleNone>Ingen</StiArrowStyleNone>
     <StiArrowStyleTriangle>Triangel</StiArrowStyleTriangle>
+    <StiBarCodePixelSnappingAlways>Alltid</StiBarCodePixelSnappingAlways>
+    <StiBarCodePixelSnappingNone>Ingen</StiBarCodePixelSnappingNone>
+    <StiBarCodePixelSnappingPrinting>Vid utskrift</StiBarCodePixelSnappingPrinting>
     <StiBorderSidesAll>Alla</StiBorderSidesAll>
     <StiBorderSidesBottom>Nedre</StiBorderSidesBottom>
     <StiBorderSidesLeft>Vänster</StiBorderSidesLeft>
@@ -3321,6 +3527,8 @@
     <StiFilterInclusionModeSelectionOnly>Endast markering</StiFilterInclusionModeSelectionOnly>
     <StiFilterItemArgument>Argument</StiFilterItemArgument>
     <StiFilterItemExpression>Uttryck</StiFilterItemExpression>
+    <StiFilterItemSource>Källa</StiFilterItemSource>
+    <StiFilterItemTarget>Mål</StiFilterItemTarget>
     <StiFilterItemValue>Värde</StiFilterItemValue>
     <StiFilterItemValueClose>Stängt värde</StiFilterItemValueClose>
     <StiFilterItemValueEnd>Slutvärde</StiFilterItemValueEnd>
@@ -3362,6 +3570,9 @@
     <StiHorAlignmentCenter>Centrera</StiHorAlignmentCenter>
     <StiHorAlignmentLeft>Vänster</StiHorAlignmentLeft>
     <StiHorAlignmentRight>Höger</StiHorAlignmentRight>
+    <StiHtmlEmbeddedFontsModeAll>Alla typsnitt</StiHtmlEmbeddedFontsModeAll>
+    <StiHtmlEmbeddedFontsModeCustomOnly>Endast anpassade</StiHtmlEmbeddedFontsModeCustomOnly>
+    <StiHtmlEmbeddedFontsModeNone>Inga</StiHtmlEmbeddedFontsModeNone>
     <StiIconAlignmentBottom>Nederkant</StiIconAlignmentBottom>
     <StiIconAlignmentLeft>Vänster</StiIconAlignmentLeft>
     <StiIconAlignmentNone>Ingen</StiIconAlignmentNone>
@@ -3981,6 +4192,11 @@
     <CalcInvisible>Beräkna osynliga</CalcInvisible>
     <CalculatedDataColumn>Beräkna datakolumner</CalculatedDataColumn>
     <CalculationMode>Beräkningsmode</CalculationMode>
+    <CalloutCaution>Inforuta Försiktighet</CalloutCaution>
+    <CalloutImportant>Inforuta Viktigt</CalloutImportant>
+    <CalloutNote>Inforuta Notering</CalloutNote>
+    <CalloutTip>Inforuta Tips</CalloutTip>
+    <CalloutWarning>Inforuta Varning</CalloutWarning>
     <CanBreak>Kan bryta</CanBreak>
     <Cancel>Avbryt</Cancel>
     <CanGrow>Kan växa</CanGrow>
@@ -4024,6 +4240,7 @@
     <CloneContainer>Kopiera kontainer</CloneContainer>
     <CloseValues>Stängningsvärden</CloseValues>
     <Code>Kod</Code>
+    <CodeBackground>Kodbakgrund</CodeBackground>
     <CodePage>Kodsida</CodePage>
     <Collapsed>Sammanslagen</Collapsed>
     <CollapseGroupFooter>Slå samman gruppfot</CollapseGroupFooter>
@@ -4251,7 +4468,7 @@
     <GridColumns>Rutnätskolumner</GridColumns>
     <GridLineColor>Färg på stödlinje</GridLineColor>
     <GridLinesHor>Horisontella stödlinjer</GridLinesHor>
-    <GridLinesHorColor>Färg på Horizontella rutnätslinjer</GridLinesHorColor>
+    <GridLinesHorColor>Färg på Horisontella rutnätslinjer</GridLinesHorColor>
     <GridLinesHorRight>Horisontell stödlinje höger</GridLinesHorRight>
     <GridLineStyle>Stödlinje stil</GridLineStyle>
     <GridLinesVert>Vertikala stödlinjer</GridLinesVert>
@@ -4354,7 +4571,7 @@
     <Interaction>Interaktion</Interaction>
     <InterlacedBrush>Interlacad borste</InterlacedBrush>
     <InterlacingHor>Interlaca horisontellt</InterlacingHor>
-    <InterlacingHorBrush>Borste för horizontell sammanflätning</InterlacingHorBrush>
+    <InterlacingHorBrush>Borste för horisontell sammanflätning</InterlacingHorBrush>
     <InterlacingVert>Interlaca vertikalt</InterlacingVert>
     <InterlacingVertBrush>Borste för vertikal sammanflätning</InterlacingVertBrush>
     <Interpolation>Interpolering</Interpolation>
@@ -4425,7 +4642,9 @@
     <Linked>Länkad</Linked>
     <ListOfArguments>Lista med argument</ListOfArguments>
     <ListOfHyperlinks>Lista med hyperlänkar</ListOfHyperlinks>
+    <ListOfSources>Lista med källor</ListOfSources>
     <ListOfTags>Lista med taggar</ListOfTags>
+    <ListOfTargets>Lista med mål</ListOfTargets>
     <ListOfToolTips>Lista med tool tips</ListOfToolTips>
     <ListOfValues>Lista med värden</ListOfValues>
     <ListOfValuesClose>Lista av värden slutet</ListOfValuesClose>
@@ -4525,6 +4744,10 @@
     <NegativeSeriesColors>Negativa seriefärger</NegativeSeriesColors>
     <NegativeTextBrush>Negativ textpensel</NegativeTextBrush>
     <NestedLevel>Nestlad nivå</NestedLevel>
+    <NetworkEdgeLength>Kantlängd i nätverk</NetworkEdgeLength>
+    <NetworkIterations>Nätverksiterationer</NetworkIterations>
+    <NetworkLayout>Nätverkslayout</NetworkLayout>
+    <NetworkRepulsion>Nätverksrepulsion</NetworkRepulsion>
     <NewColumnAfter>Ny kolumn efter</NewColumnAfter>
     <NewColumnBefore>Ny kolumn före</NewColumnBefore>
     <NewPageAfter>Ny sida efter</NewPageAfter>
@@ -4583,6 +4806,7 @@
     <PathSchema>Scheamväg</PathSchema>
     <Pattern>Mönster</Pattern>
     <PDFPreview>PDF-förhandsgranskning</PDFPreview>
+    <PixelSnapping>Fäst mot pixlar</PixelSnapping>
     <Placeholder>Platshållare</Placeholder>
     <Placement>Placering</Placement>
     <PlaceOnToolbox>Placering verktygslåda</PlaceOnToolbox>
@@ -4619,6 +4843,8 @@
     <ProductHomePage>Produktens hemsida</ProductHomePage>
     <Property>Egenskap</Property>
     <Provider>Leverantör</Provider>
+    <Quote>Citat</Quote>
+    <QuoteBar>Citatstapel</QuoteBar>
     <RadarStyle>Radarstil</RadarStyle>
     <RadialBarBorderBrush>Radiell stapel kantpensel</RadialBarBorderBrush>
     <RadialBarBrush>Radiell stapel pensel</RadialBarBrush>
@@ -4689,6 +4915,7 @@
     <RowHeaderWidth>Radhuvud bredd</RowHeaderWidth>
     <Rows>Rader</Rows>
     <RowsPerPage>Rader per sida</RowsPerPage>
+    <Rule>Horisontell linje</Rule>
     <Scale>Skala</Scale>
     <ScaleHor>Skala Hor</ScaleHor>
     <ScriptLanguage>Scriptspråk</ScriptLanguage>
@@ -4790,6 +5017,7 @@
     <Size>Storlek</Size>
     <SizeMode>Storleksmod</SizeMode>
     <Skin>Utseende</Skin>
+    <SkipCells>Hoppa över celler</SkipCells>
     <SkipFirst>Hoppa över första</SkipFirst>
     <SkipIndices>Skippa Index</SkipIndices>
     <SkipIndicesObj>Skippa Index</SkipIndicesObj>
@@ -4807,6 +5035,9 @@
     <SortingEnabled>Sortering påslagen</SortingEnabled>
     <SortLetters>A-Ö</SortLetters>
     <SortType>Sorteringstyp</SortType>
+    <Source>Källa</Source>
+    <SourceDataColumn>Källa datakolumn</SourceDataColumn>
+    <Sources>Källor</Sources>
     <Space>Mellanslag</Space>
     <SpaceRatio>Mellanrumsförhållande</SpaceRatio>
     <Spacing>Mellanrum</Spacing>
@@ -4862,9 +5093,11 @@
     <TagValue>Tagvärde</TagValue>
     <Target>Mål</Target>
     <TargetColor>Målfärg</TargetColor>
+    <TargetDataColumn>Mål datakolumn</TargetDataColumn>
     <TargetFormat>Målformat</TargetFormat>
     <TargetIcon>Målikon</TargetIcon>
     <TargetMode>Målläge</TargetMode>
+    <Targets>Mål</Targets>
     <TargetSettings>Mål</TargetSettings>
     <Tension>Tension</Tension>
     <Text>Text</Text>
@@ -5005,6 +5238,7 @@
     <Weights>Vikter</Weights>
     <Width>Bredd</Width>
     <WindowState>Fönstertillstånd</WindowState>
+    <WinLoss>Vinst / Förlust</WinLoss>
     <WinLossNegative>Vinst/förlust negativ</WinLossNegative>
     <WinLossPositive>Vinst/förlust positiv</WinLossPositive>
     <WordWrap>Ordbrytning</WordWrap>
@@ -5124,6 +5358,7 @@
     <qnCovertColumnType>Du har ändrat kolumntypen. Vill du aktivera datatransformation för kolumnen för denna datakälla?</qnCovertColumnType>
     <qnDataWriting>Om du tillåter detta kan ett program ändra data i dina databaser: tabellernas rader kan läggas till, uppdateras och tas bort, och en ändring av data kan inte ångras av designern.</qnDataWriting>
     <qnDataWritingResponsibility>Du tar ansvaret för det som skrivs. Tillåta skrivning?</qnDataWritingResponsibility>
+    <qnDeleteAll>Vill du radera alla objekt?</qnDeleteAll>
     <qnDictionaryNew>Vill du skapa en ny ordbok?</qnDictionaryNew>
     <qnLanguageNew>Du har ändrat rapportens språk. Det betyder att en ny rapport kommer att genereras. Är du säker på att du vill spara det nya språket?</qnLanguageNew>
     <qnPageDelete>Vill du radera sida?</qnPageDelete>
@@ -5185,6 +5420,7 @@
     <ClickForMoreDetails>Klicka för mer detaljer</ClickForMoreDetails>
     <ClickHereToCreateNewCondition>för att skapa ett nytt villkor</ClickHereToCreateNewCondition>
     <ClickHereToCreateNewField>för att skapa ett nytt fält</ClickHereToCreateNewField>
+    <ClickHereToCreateNewFilter>för att skapa ett nytt filter</ClickHereToCreateNewFilter>
     <CollapseAll>Kollapsa alla</CollapseAll>
     <Collection>Samling</Collection>
     <CompilationAccess>Kompileringsåtkomst</CompilationAccess>
@@ -5198,9 +5434,14 @@
     <CrossBands>Kors-band</CrossBands>
     <CustomRange>Anpassat intervall</CustomRange>
     <DashboardOnly>Endast dashboard och datatransformation</DashboardOnly>
+    <DataConnectFailed>Det gick inte att ansluta till datakällan.</DataConnectFailed>
+    <DataNotAffectedHint>Själva rapporten påverkas inte.</DataNotAffectedHint>
+    <DataNotLoaded>Data för {0} har inte lästs in</DataNotLoaded>
+    <DataNotLoadedHint>Läs in data för att bläddra igenom värdena i {0} här.</DataNotLoadedHint>
     <Dialogs>Dialoger</Dialogs>
     <EditStyles>Redigera stiler</EditStyles>
     <Email>E-post</Email>
+    <EmbedIntoReport>Bädda in i rapporten</EmbedIntoReport>
     <EnableCacheAllDataMode>Aktivera läget Cacha alla data</EnableCacheAllDataMode>
     <Enhancements>Förbättringar</Enhancements>
     <EnterDataManually>Ange data manuellt</EnterDataManually>
@@ -5208,6 +5449,7 @@
     <EventsAccess>Händelseåtkomst</EventsAccess>
     <EventsTab>Händelseflik</EventsTab>
     <ExpandAll>Expandera alla</ExpandAll>
+    <FilePathKeptHint>Rapporten sparar sökvägen till filen</FilePathKeptHint>
     <FilterAnd>och</FilterAnd>
     <FilterOr>eller</FilterOr>
     <FinishingReport>Slutförde rapport</FinishingReport>
@@ -5220,6 +5462,7 @@
     <HideUnlistedExportsInTheViewer>Dölj olistade exporter i visaren</HideUnlistedExportsInTheViewer>
     <History>Historik</History>
     <IfEmpty>Om {0} är tom</IfEmpty>
+    <ImportDropHint>Släpp en {0}- eller {1}-fil här, eller välj en</ImportDropHint>
     <Infographics>Infografik</Infographics>
     <InfoMessage>{0} - {1} hittade.</InfoMessage>
     <InformationMessages>Informationsmeddelande</InformationMessages>
@@ -5250,11 +5493,12 @@
     <LabelPlatform>Om plattformen är .NET används ett C#-skript. Om plattformen är JS används JavaScript.</LabelPlatform>
     <LabelQueryTimeout>Frågetidsgräns:</LabelQueryTimeout>
     <LabelSystemVariable>Systemvariabel:</LabelSystemVariable>
-    <LabelTableOfContentsHint>Markera de komponenter som ska bilda innehållsförteckningen. En komponent motsvarar en rubriknivå.</LabelTableOfContentsHint>
+    <LabelTableOfContentsHint>Markera de komponenter som ska ingå i innehållsförteckningen. Kapslade markerade komponenter blir underrubriker.</LabelTableOfContentsHint>
     <LabelTotals>Total</LabelTotals>
     <LabelType>Typ:</LabelType>
     <LabelUserName>Användarnamn:</LabelUserName>
     <LabelValue>Värde:</LabelValue>
+    <LoadData>Läs in data</LoadData>
     <LoadingReport>Laddar rapport</LoadingReport>
     <nameAssembly>Assembly</nameAssembly>
     <NewFeatures>Nya funktioner</NewFeatures>
@@ -5273,20 +5517,29 @@
     <ProfessionalConfiguration>Alla objektegenskaper.</ProfessionalConfiguration>
     <PropertiesTab>Flik för egenskaper</PropertiesTab>
     <RangeAll>Alla</RangeAll>
+    <RangeCurrent>Nuvarande</RangeCurrent>
     <RangeCurrentPage>Nuvarande sida</RangeCurrentPage>
-    <RangeInfo>Ange sidnummer och/eller sidspann separerat med kommatecken. Example: 1, 3, 5-12</RangeInfo>
+    <RangeInfo>Sidnummer eller sidspann, separerade med kommatecken: 1, 3, 5-12</RangeInfo>
     <RangePage>Sidspann</RangePage>
     <RangePages>Sidor:</RangePages>
+    <RecentAddresses>Senaste adresser</RecentAddresses>
+    <RecentFiles>Senaste filer</RecentFiles>
+    <RecentFilesHint>Filer som du öppnar visas här</RecentFilesHint>
+    <RecentLinksHint>Länkar som du använder visas här</RecentLinksHint>
     <ReportChecker>Rapportkontroll</ReportChecker>
     <ReportRenderingMessages>Meddelande rapportrenderings</ReportRenderingMessages>
     <RestartDesigner>Du behöver starta om rapportdesignern</RestartDesigner>
+    <RowNofM>Rad {0} av {1}</RowNofM>
+    <RowsNofM>Rader {0}-{1} av {2}</RowsNofM>
     <SaveReportPagesOrFormsFromReport>Spara rapporten, sidor eller formulär</SaveReportPagesOrFormsFromReport>
     <SavingReport>Spara rapport</SavingReport>
     <ScriptEvalAccess>Skript-evalåtkomst</ScriptEvalAccess>
     <ScriptSecurity>Skriptsäkerhet</ScriptSecurity>
     <SecondPass>Andra passet</SecondPass>
+    <Selected>Valda</Selected>
     <Shapes>Former</Shapes>
     <ShowIncompatibleTypes>Visa inkompatibla typer</ShowIncompatibleTypes>
+    <ShowingDemoData>Visar demodata</ShowingDemoData>
     <ShowOnParametersPanel>Visa på parameterpanelen</ShowOnParametersPanel>
     <Standard>Standard</Standard>
     <StandardConfiguration>Huvudsakliga objektegenskaper utom de som sällan används.</StandardConfiguration>
@@ -5385,6 +5638,7 @@
     <Scheduler>Schemaläggare</Scheduler>
     <Schedulers>Schemaläggare</Schedulers>
     <SenderEmail>Avsändarens e-post</SenderEmail>
+    <ShowHTMLReportsInMessageBody>Visa HTML-rapporter i meddelandetexten</ShowHTMLReportsInMessageBody>
     <SmtpSettings>SMTP-inställningar</SmtpSettings>
     <StopAllRunningTasksAtEndOfRepetitionDuration>Stoppa alla pågående uppgifter när upprepningstiden är slut</StopAllRunningTasksAtEndOfRepetitionDuration>
     <StopTasksIfItRunsLongerThan>Stoppa uppgifter om de körs längre än</StopTasksIfItRunsLongerThan>
@@ -5437,7 +5691,7 @@
     <FlowchartPreparation>Flödesschema: Förbered</FlowchartPreparation>
     <FlowchartSort>Flödesschema: Sortera</FlowchartSort>
     <Frame>Ram</Frame>
-    <HorizontalLine>Horizontell linje</HorizontalLine>
+    <HorizontalLine>Horisontell linje</HorizontalLine>
     <InsertShapes>Lägg till form</InsertShapes>
     <LeftAndRightLine>Vänster och högerlinje</LeftAndRightLine>
     <Lines>Linjer</Lines>
@@ -5463,13 +5717,23 @@
   <Signature>
     <ClearSignature>Rensa signatur</ClearSignature>
     <DigitalSignatureEmptyWatermark>Plats för digital signatur i PDF-visaren</DigitalSignatureEmptyWatermark>
+    <ImageFill>Fyll</ImageFill>
+    <ImageFit>Anpassa</ImageFit>
+    <ImageOriginal>Original</ImageOriginal>
     <InsertImage>Infoga bild</InsertImage>
     <InsertText>Infoga text</InsertText>
     <LoadSignature>Läs in signatur</LoadSignature>
     <NoSavedItems>Inga sparade objekt</NoSavedItems>
     <PdfDigitalSignatureTitle>Välj de objekt som du vill visa i signaturen på PDF-filen.</PdfDigitalSignatureTitle>
+    <Pen>Penna</Pen>
     <SaveSignature>Spara signatur</SaveSignature>
     <SignatureSavedSuccessfully>Signaturen sparades.</SignatureSavedSuccessfully>
+    <SignHint>Rita, skriv en text eller lägg till en bild för att signera.</SignHint>
+    <Thickness>Tjocklek</Thickness>
+    <ThicknessBold>Tjock</ThicknessBold>
+    <ThicknessMedium>Medel</ThicknessMedium>
+    <ThicknessThin>Tunn</ThicknessThin>
+    <TypeHere>Skriv här</TypeHere>
     <UseBrush>Använd pensel</UseBrush>
   </Signature>
   <StimulAI>
@@ -5617,6 +5881,11 @@
     <CustomCategory>Anpassad kategori</CustomCategory>
     <EditCode>Redigera kod</EditCode>
     <EditWithBlockly>Redigera med Blockly</EditWithBlockly>
+    <LanguageBlockly>Blockly: rapportgeneratorer på alla plattformar.</LanguageBlockly>
+    <LanguageCSharp>C#: rapportgeneratorer för .NET Framework, .NET och JavaScript.</LanguageCSharp>
+    <LanguageJS>JS: rapportgeneratorer för JavaScript, PHP och Python.</LanguageJS>
+    <LanguagesIntroduction>Funktionskroppen körs enligt rapportens scriptspråk. Den här rapporten använder {0}.</LanguagesIntroduction>
+    <LanguageVB>VB: endast rapportgeneratorn för .NET Framework, i beräkningsmode Kompilering.</LanguageVB>
     <ReturnType>Returtyp</ReturnType>
     <Script>Skript</Script>
     <ScriptMode>Skriptläge</ScriptMode>
@@ -5635,6 +5904,7 @@
     <Title>Välkommen till Stimulsoft Demo</Title>
   </WelcomeScreen>
   <Wizards>
+    <AddToPage>Lägg till på sidan</AddToPage>
     <AIGeneratedDashboard>AI-genererad Dashboard</AIGeneratedDashboard>
     <AIGeneratedReport>AI-genererad Rapport</AIGeneratedReport>
     <AIWizard>AI-guide</AIWizard>
@@ -5649,6 +5919,7 @@
     <ButtonNext>&amp;Nästa &gt;</ButtonNext>
     <ColumnsOrder>Kolumnordning</ColumnsOrder>
     <Company>Företag</Company>
+    <ContinueTo>Fortsätt till {0}</ContinueTo>
     <CreateDataManually>Skapa data manuellt</CreateDataManually>
     <Custom>Anpassad</Custom>
     <DataRelation>Relation</DataRelation>
@@ -5682,7 +5953,43 @@
     <infoSort>Ange sortering av data. Du kan sortera omedelbart utifrån flera kolumner.</infoSort>
     <infoThemes>Välj tema till din rapport.</infoThemes>
     <infoTotals>Lägg till summerad information i din rapport.</infoTotals>
+    <Label>Etikett</Label>
+    <LabelCheckAfterSheet>Inte kontrollerat förrän arket passar</LabelCheckAfterSheet>
+    <LabelCheckDots>Strecken skrivs ut jämnt</LabelCheckDots>
+    <LabelCheckDotsDetail>Modul {0} vid {1} DPI, minimum är {2}</LabelCheckDotsDetail>
+    <LabelCheckDotsModuleDetail>Punkter per modul: {0} vid {1} DPI ({2}), minimum är {3}</LabelCheckDotsModuleDetail>
+    <LabelCheckDotsProblem>Strecken är för tunna för skannrar</LabelCheckDotsProblem>
+    <LabelCheckHeight>Innehållet får plats i etikettens höjd</LabelCheckHeight>
+    <LabelCheckHeightDetail>{0} av {1}</LabelCheckHeightDetail>
+    <LabelCheckHeightProblem>Innehållet får inte plats i etikettens höjd</LabelCheckHeightProblem>
+    <LabelCheckNoBarCode>Ingen streckkod</LabelCheckNoBarCode>
+    <LabelCheckNoPrinter>Ingen standardskrivare</LabelCheckNoPrinter>
+    <LabelCheckNoRecords>Inga poster att kontrollera</LabelCheckNoRecords>
+    <LabelCheckNoSizes>Vissa storlekar är tomma</LabelCheckNoSizes>
+    <LabelCheckNoSource>Ingen datakälla</LabelCheckNoSource>
+    <LabelCheckOffsetProblem>Skrivarförskjutningen flyttar etiketterna utanför arket</LabelCheckOffsetProblem>
+    <LabelCheckOffsetProblemDetail>Förskjutning {0} åt höger och {1} nedåt, etiketterna går {2} utanför papperets kant</LabelCheckOffsetProblemDetail>
+    <LabelCheckPrinter>Etiketterna får plats i utskriftsområdet</LabelCheckPrinter>
+    <LabelCheckPrinterDetail>Skrivaren '{0}' skriver ut från {1}, etiketterna från {2}</LabelCheckPrinterDetail>
+    <LabelCheckPrinterProblem>Etiketterna når kanten som skrivaren inte kan skriva ut</LabelCheckPrinterProblem>
+    <LabelCheckPrinterReading>Läser standardskrivaren</LabelCheckPrinterReading>
+    <LabelCheckRecords>Posterna kan kodas</LabelCheckRecords>
+    <LabelCheckRecordsDetail>Kontrollerade poster: {0} av {1}</LabelCheckRecordsDetail>
+    <LabelCheckRecordsProblem>Post {0} kan inte kodas i {1}</LabelCheckRecordsProblem>
+    <LabelCheckRecordsReadProblem>Posterna kan inte läsas</LabelCheckRecordsReadProblem>
+    <LabelCheckSheet>Layouten får plats på arket</LabelCheckSheet>
+    <LabelCheckSheetDetail>{0} på {1}, minsta marginal {2}</LabelCheckSheetDetail>
+    <LabelCheckSheetProblem>Etiketterna får inte plats på arket</LabelCheckSheetProblem>
+    <LabelCheckSheetProblemDetail>Etiketterna går {0} utanför papperets kant</LabelCheckSheetProblemDetail>
+    <LabelCheckSizeDetail>{0}: {1}</LabelCheckSizeDetail>
+    <LabelCheckSizeProblem>En storlek är ogiltig</LabelCheckSizeProblem>
+    <LabelCheckWidth>Streckkoden och tysta zoner får plats</LabelCheckWidth>
+    <LabelCheckWidthDetail>{0} av {1} bred</LabelCheckWidthDetail>
+    <LabelCheckWidthProblem>Streckkoden är bredare än etiketten</LabelCheckWidthProblem>
+    <LabelCheckWidthRecordDetail>Post {0} av {1}: {2} av {3} bred</LabelCheckWidthRecordDetail>
+    <LabelCornerText>Hörntext</LabelCornerText>
     <LabelDirection>Riktning:</LabelDirection>
+    <LabelDots>punkter</LabelDots>
     <LabelHeight>Höjd:</LabelHeight>
     <LabelHorizontalGap>Horisontellt avstånd:</LabelHorizontalGap>
     <LabelLabelType>Etiketttyp:</LabelLabelType>
@@ -5691,12 +5998,21 @@
     <LabelNumberOfRows>Antal rader:</LabelNumberOfRows>
     <LabelPageHeight>Sidhöjd:</LabelPageHeight>
     <LabelPageWidth>Sidbredd:</LabelPageWidth>
+    <LabelPreviewCaption>Etikett {0} i verkliga proportioner</LabelPreviewCaption>
+    <LabelPrinterResolution>Skrivarupplösning</LabelPrinterResolution>
+    <LabelPrintTestPage>Skriv ut testsida</LabelPrintTestPage>
+    <LabelQuietZones>Tysta zoner</LabelQuietZones>
+    <LabelReadyToPrint>Etiketter: {0}, ark: {1}</LabelReadyToPrint>
     <LabelReport>Etikettrapport</LabelReport>
     <LabelSettings>Etikettinställningar</LabelSettings>
     <LabelSize>Storlek:</LabelSize>
+    <LabelStartHere>Utskriften börjar här</LabelStartHere>
+    <LabelStartsAt>Börjar vid etikett {0}</LabelStartsAt>
+    <LabelTestPageOutlines>Skriv ut etikettkonturer på testsidan</LabelTestPageOutlines>
     <LabelTopMargin>Övre marginal:</LabelTopMargin>
     <LabelVerticalGap>Vertikalt avstånd:</LabelVerticalGap>
     <LabelWidth>Bredd:</LabelWidth>
+    <LabelWizard>Etikettguide</LabelWizard>
     <Layout>Layout</Layout>
     <Mapping>Mappning</Mapping>
     <MarkAll>Markera &amp;alla</MarkAll>
@@ -5706,6 +6022,7 @@
     <OpenExistingReport>Öppna existerande rapport</OpenExistingReport>
     <OpenFrom>Öppna från {0}</OpenFrom>
     <Preview>Förhandsgranska</Preview>
+    <ReportThemes>Rapportteman</ReportThemes>
     <Reset>&amp;Återställ</Reset>
     <Results>Resultat</Results>
     <RunWizard>Kör guide</RunWizard>
@@ -5717,6 +6034,9 @@
     <Sort>Sortera</Sort>
     <Spreadsheet>Kalkylblad</Spreadsheet>
     <StandardReport>Standardrapport</StandardReport>
+    <SuggestColumnsNote>Väljer de kolumner som en rapport vanligtvis behöver.</SuggestColumnsNote>
+    <SuggestedColumns>AI föreslog {0} av {1} kolumner.</SuggestedColumns>
+    <SuggestionFailed>AI kunde inte föreslå kolumner.</SuggestionFailed>
     <SuggestWithAI>Föreslå med AI</SuggestWithAI>
     <Themes>Teman</Themes>
     <title>Ny rapport</title>
